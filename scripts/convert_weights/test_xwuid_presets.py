@@ -17,9 +17,9 @@ class XwuidPresetsTest(unittest.TestCase):
 
     def test_reproducible_and_complete(self):
         self.assertEqual(build_presets(DEFAULT_INPUT_SNAPSHOT), self.output)
-        self.assertEqual(len(self.output['presets']), 61)
-        self.assertEqual(len(self.variants), 278)
-        self.assertEqual(len({v['id'] for v in self.variants}), 278)
+        self.assertEqual(len(self.output['presets']), 62)
+        self.assertEqual(len(self.variants), 285)
+        self.assertEqual(len({v['id'] for v in self.variants}), len(self.variants))
         # Every source mode is represented, including both identical Rover forms.
         for character, modes in self.source['templates'].items():
             for modal, template in modes.items():

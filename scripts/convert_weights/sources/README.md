@@ -1,10 +1,12 @@
 # XutheringWavesUID weight snapshot
 
-`xwuid.json` is the decoded `TEMPLATES` / `CONDITIONS` data from
-[IceHe/okww-xwuid-echo-score](https://github.com/IceHe/okww-xwuid-echo-score/blob/843cd0783af7ba2230b01f910d97de3e93d4e027/echo-score/xwuid_echo_data.py).
-The `source` object records the distribution commit, source-file SHA-256, original
-resource repository and resource commit. The source project is GPL-3.0; its license
-is retained in `LICENSE-XWUID`. This attribution applies to the imported snapshot.
+`xwuid.json` contains the role templates and conditions from
+[XutheringWavesUID-Resources](https://cnb.cool/loping151/XutheringWavesUID-Resources)
+at commit `ce8fcc11c1c94e9360e1072e2e5594b55b4ceb56` (2026-11-12).
+The `source` object records the repository, commit and resource directory.
+The previous snapshot came from
+[IceHe/okww-xwuid-echo-score](https://github.com/IceHe/okww-xwuid-echo-score/blob/843cd0783af7ba2230b01f910d97de3e93d4e027/echo-score/xwuid_echo_data.py);
+its GPL-3.0 license is retained in `LICENSE-XWUID`.
 
 Generate and verify the app presets offline from the repository root:
 
@@ -14,12 +16,14 @@ python3 scripts/convert_weights/test_xwuid_presets.py
 ```
 
 The generator also accepts `input_snapshot.json [output_presets.json]` arguments.
-For a future refresh, inspect the upstream data file, extract its `_ENCODED` string
-literal with `ast.parse` / `ast.literal_eval`, decode with `base64.b85decode` then
-`zlib.decompress`, and parse as JSON. Do not execute the downloaded Python module.
-Update provenance alongside the decoded data, then regenerate and run the tests.
-The pinned snapshot contains 68 templates; four identical Rover pairs are merged,
-resulting in 64 distinct templates, 61 character groups and 278 cost/main-stat variants.
+To refresh the snapshot, read the JSON files under
+`XutheringWavesUID/resource/map/character` at the chosen commit. For each directory,
+key `templates` by the directory name, `calc.json` by `default`, and
+`calc-<mode>.json` by its mode suffix. Include `condition.json` under
+`conditions` when present. Keep existing mode order, sort keys within each
+template, and record the new commit before regenerating and testing.
+The pinned snapshot contains 69 templates. Four identical Rover pairs are merged,
+yielding 65 distinct templates, 62 character groups and 285 cost/main-stat variants.
 
 All 13 per-unit weights are stored on every generated variant. Skill damage weights
 are `sub_props[技能伤害加成] * skill_weight[index]`. Raw main scores include both main

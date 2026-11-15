@@ -29,6 +29,6 @@ for (const file of ['linear_default','fixed','wuwa_echo_tool','mc_boost_assistan
     }
   }
 }
-assert.equal(total,578);
+assert.equal(total,585);
 assert.match(errorText({message:'当前评分规则无法达到这个目标，请降低目标分数。（TargetScoreImpossible）'}),/cannot be reached/);
-console.log('Localization coverage passed: all static labels, literal message keys, 13 stats, 578 preset variants and descriptions.');
+console.log(`Localization coverage passed: all static labels, literal message keys, 13 stats, ${total} preset variants and descriptions.`);

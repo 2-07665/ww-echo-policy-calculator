@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026.10.19.1",
+  "version": "2026.11.15.1",
   "characters": {
     "绯雪": {
       "en": "Hiyuki",
@@ -37,6 +37,10 @@
     "锁暝": {
       "en": "Suoming",
       "release_date": "2026-10-22"
+    },
+    "莉莉": {
+      "en": "Lily",
+      "release_date": "2026-11-12"
     },
     "西格莉卡": {
       "en": "Sigrika",
@@ -4774,12 +4778,9 @@
     },
     "qq_bot": {
       "source": {
-        "repository": "https://github.com/IceHe/okww-xwuid-echo-score",
-        "commit": "843cd0783af7ba2230b01f910d97de3e93d4e027",
-        "path": "echo-score/xwuid_echo_data.py",
-        "sha256": "94b9297fc95e4b57b37aa78629ba1025df5b50dbcd5e99713ceeba5413cc6596",
         "resourceRepository": "https://cnb.cool/loping151/XutheringWavesUID-Resources",
-        "resourceCommit": "c2bd6cd0036a1065ed56ac23243a7779c8f310e0"
+        "resourceCommit": "ce8fcc11c1c94e9360e1072e2e5594b55b4ceb56",
+        "resourcePath": "XutheringWavesUID/resource/map/character"
       },
       "presets": [
         {
@@ -5553,67 +5554,95 @@
           "presetName": "绯雪",
           "variants": [
             {
-              "variantName": "4C 攻击/暴击伤害",
-              "mainBuffScore": 13.56,
+              "variantName": "4C 暴击伤害",
+              "mainBuffScore": 9.521096,
               "cost": 4,
               "mainStats": [
-                "攻击%",
                 "暴击伤害"
               ],
-              "id": "xwuid:1108:default:4:攻击%+暴击伤害",
+              "id": "xwuid:1108:default:4:暴击伤害",
               "weights": {
-                "Crit_Rate": 1.5,
+                "Crit_Rate": 1.7,
                 "Crit_Damage": 1.0,
-                "Attack": 1.4,
+                "Attack": 1.1,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.1,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.25,
                 "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
-                "Skill_Damage": 0.0,
-                "Ult_Damage": 0.8
+                "Skill_Damage": 0.0968,
+                "Ult_Damage": 1.0527
               },
               "sourceTemplate": {
                 "characterId": "1108",
                 "modal": "default"
               },
-              "sourceScoreMax": 83.628
+              "sourceScoreMax": 79.342
+            },
+            {
+              "variantName": "4C 攻击",
+              "mainBuffScore": 9.521085,
+              "cost": 4,
+              "mainStats": [
+                "攻击%"
+              ],
+              "id": "xwuid:1108:default:4:攻击%",
+              "weights": {
+                "Crit_Rate": 1.7,
+                "Crit_Damage": 1.0,
+                "Attack": 1.1,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.1,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0968,
+                "Ult_Damage": 1.0527
+              },
+              "sourceTemplate": {
+                "characterId": "1108",
+                "modal": "default"
+              },
+              "sourceScoreMax": 79.342
             },
             {
               "variantName": "4C 暴击",
-              "mainBuffScore": 10.92,
+              "mainBuffScore": 7.747786,
               "cost": 4,
               "mainStats": [
                 "暴击"
               ],
               "id": "xwuid:1108:default:4:暴击",
               "weights": {
-                "Crit_Rate": 1.5,
+                "Crit_Rate": 1.7,
                 "Crit_Damage": 1.0,
-                "Attack": 1.4,
+                "Attack": 1.1,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.1,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.25,
                 "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
-                "Skill_Damage": 0.0,
-                "Ult_Damage": 0.8
+                "Skill_Damage": 0.0968,
+                "Ult_Damage": 1.0527
               },
               "sourceTemplate": {
                 "characterId": "1108",
                 "modal": "default"
               },
-              "sourceScoreMax": 83.628
+              "sourceScoreMax": 79.342
             },
             {
               "variantName": "3C 属性伤害加成/攻击",
-              "mainBuffScore": 11.5,
+              "mainBuffScore": 9.52105,
               "cost": 3,
               "mainStats": [
                 "属性伤害加成",
@@ -5621,54 +5650,54 @@
               ],
               "id": "xwuid:1108:default:3:属性伤害加成+攻击%",
               "weights": {
-                "Crit_Rate": 1.5,
+                "Crit_Rate": 1.7,
                 "Crit_Damage": 1.0,
-                "Attack": 1.4,
+                "Attack": 1.1,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.1,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.25,
                 "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
-                "Skill_Damage": 0.0,
-                "Ult_Damage": 0.8
+                "Skill_Damage": 0.0968,
+                "Ult_Damage": 1.0527
               },
               "sourceTemplate": {
                 "characterId": "1108",
                 "modal": "default"
               },
-              "sourceScoreMax": 81.57
+              "sourceScoreMax": 79.342
             },
             {
               "variantName": "1C 攻击",
-              "mainBuffScore": 12.6,
+              "mainBuffScore": 9.521046,
               "cost": 1,
               "mainStats": [
                 "攻击%"
               ],
               "id": "xwuid:1108:default:1:攻击%",
               "weights": {
-                "Crit_Rate": 1.5,
+                "Crit_Rate": 1.7,
                 "Crit_Damage": 1.0,
-                "Attack": 1.4,
+                "Attack": 1.1,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.1,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.25,
                 "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
-                "Skill_Damage": 0.0,
-                "Ult_Damage": 0.8
+                "Skill_Damage": 0.0968,
+                "Ult_Damage": 1.0527
               },
               "sourceTemplate": {
                 "characterId": "1108",
                 "modal": "default"
               },
-              "sourceScoreMax": 82.669
+              "sourceScoreMax": 79.342
             }
           ]
         },
@@ -9230,7 +9259,7 @@
           "variants": [
             {
               "variantName": "4C 暴击/暴击伤害",
-              "mainBuffScore": 14.75,
+              "mainBuffScore": 10.268452,
               "cost": 4,
               "mainStats": [
                 "暴击",
@@ -9238,58 +9267,58 @@
               ],
               "id": "xwuid:1312:default:4:暴击+暴击伤害",
               "weights": {
-                "Crit_Rate": 2.0,
+                "Crit_Rate": 2.2,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 1.18,
                 "Defence": 0.0,
                 "HP": 0.0,
                 "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.15,
-                "Basic_Attack_Damage": 0.77,
+                "Basic_Attack_Damage": 0.9408,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.165
+                "Ult_Damage": 0.1344
               },
               "sourceTemplate": {
                 "characterId": "1312",
                 "modal": "default"
               },
-              "sourceScoreMax": 86.202
+              "sourceScoreMax": 85.569
             },
             {
               "variantName": "4C 攻击",
-              "mainBuffScore": 12.825,
+              "mainBuffScore": 8.962653,
               "cost": 4,
               "mainStats": [
                 "攻击%"
               ],
               "id": "xwuid:1312:default:4:攻击%",
               "weights": {
-                "Crit_Rate": 2.0,
+                "Crit_Rate": 2.2,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 1.18,
                 "Defence": 0.0,
                 "HP": 0.0,
                 "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.15,
-                "Basic_Attack_Damage": 0.77,
+                "Basic_Attack_Damage": 0.9408,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.165
+                "Ult_Damage": 0.1344
               },
               "sourceTemplate": {
                 "characterId": "1312",
                 "modal": "default"
               },
-              "sourceScoreMax": 86.202
+              "sourceScoreMax": 85.569
             },
             {
               "variantName": "3C 属性伤害加成/攻击",
-              "mainBuffScore": 11.5,
+              "mainBuffScore": 10.26834,
               "cost": 3,
               "mainStats": [
                 "属性伤害加成",
@@ -9297,54 +9326,54 @@
               ],
               "id": "xwuid:1312:default:3:属性伤害加成+攻击%",
               "weights": {
-                "Crit_Rate": 2.0,
+                "Crit_Rate": 2.2,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 1.18,
                 "Defence": 0.0,
                 "HP": 0.0,
                 "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.15,
-                "Basic_Attack_Damage": 0.77,
+                "Basic_Attack_Damage": 0.9408,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.165
+                "Ult_Damage": 0.1344
               },
               "sourceTemplate": {
                 "characterId": "1312",
                 "modal": "default"
               },
-              "sourceScoreMax": 82.952
+              "sourceScoreMax": 85.569
             },
             {
               "variantName": "1C 攻击",
-              "mainBuffScore": 10.8,
+              "mainBuffScore": 10.268298,
               "cost": 1,
               "mainStats": [
                 "攻击%"
               ],
               "id": "xwuid:1312:default:1:攻击%",
               "weights": {
-                "Crit_Rate": 2.0,
+                "Crit_Rate": 2.2,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 1.18,
                 "Defence": 0.0,
                 "HP": 0.0,
                 "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.15,
-                "Basic_Attack_Damage": 0.77,
+                "Basic_Attack_Damage": 0.9408,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.165
+                "Ult_Damage": 0.1344
               },
               "sourceTemplate": {
                 "characterId": "1312",
                 "modal": "default"
               },
-              "sourceScoreMax": 82.251
+              "sourceScoreMax": 85.569
             }
           ]
         },
@@ -10639,37 +10668,38 @@
           "presetName": "清宵",
           "variants": [
             {
-              "variantName": "4C 暴击伤害",
-              "mainBuffScore": 14.75,
+              "variantName": "4C 暴击/暴击伤害",
+              "mainBuffScore": 8.835392,
               "cost": 4,
               "mainStats": [
+                "暴击",
                 "暴击伤害"
               ],
-              "id": "xwuid:1413:default:4:暴击伤害",
+              "id": "xwuid:1413:default:4:暴击+暴击伤害",
               "weights": {
                 "Crit_Rate": 2.0,
                 "Crit_Damage": 1.0,
-                "Attack": 1.25,
+                "Attack": 1.09,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.44,
-                "Heavy_Attack_Damage": 0.715,
+                "Basic_Attack_Damage": 0.187,
+                "Heavy_Attack_Damage": 0.306,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.605
+                "Ult_Damage": 0.2635
               },
               "sourceTemplate": {
                 "characterId": "1413",
                 "modal": "default"
               },
-              "sourceScoreMax": 87.344
+              "sourceScoreMax": 73.628
             },
             {
               "variantName": "4C 攻击",
-              "mainBuffScore": 12.825,
+              "mainBuffScore": 7.71183,
               "cost": 4,
               "mainStats": [
                 "攻击%"
@@ -10678,56 +10708,27 @@
               "weights": {
                 "Crit_Rate": 2.0,
                 "Crit_Damage": 1.0,
-                "Attack": 1.25,
+                "Attack": 1.09,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.44,
-                "Heavy_Attack_Damage": 0.715,
+                "Basic_Attack_Damage": 0.187,
+                "Heavy_Attack_Damage": 0.306,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.605
+                "Ult_Damage": 0.2635
               },
               "sourceTemplate": {
                 "characterId": "1413",
                 "modal": "default"
               },
-              "sourceScoreMax": 87.344
-            },
-            {
-              "variantName": "4C 暴击",
-              "mainBuffScore": 12.55,
-              "cost": 4,
-              "mainStats": [
-                "暴击"
-              ],
-              "id": "xwuid:1413:default:4:暴击",
-              "weights": {
-                "Crit_Rate": 2.0,
-                "Crit_Damage": 1.0,
-                "Attack": 1.25,
-                "Defence": 0.0,
-                "HP": 0.0,
-                "Attack_Flat": 0.13,
-                "Defence_Flat": 0.0,
-                "HP_Flat": 0.0,
-                "ER": 0.2,
-                "Basic_Attack_Damage": 0.44,
-                "Heavy_Attack_Damage": 0.715,
-                "Skill_Damage": 0.0,
-                "Ult_Damage": 0.605
-              },
-              "sourceTemplate": {
-                "characterId": "1413",
-                "modal": "default"
-              },
-              "sourceScoreMax": 87.344
+              "sourceScoreMax": 73.628
             },
             {
               "variantName": "3C 属性伤害加成/攻击",
-              "mainBuffScore": 11.5,
+              "mainBuffScore": 8.83544,
               "cost": 3,
               "mainStats": [
                 "属性伤害加成",
@@ -10737,27 +10738,27 @@
               "weights": {
                 "Crit_Rate": 2.0,
                 "Crit_Damage": 1.0,
-                "Attack": 1.25,
+                "Attack": 1.09,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.44,
-                "Heavy_Attack_Damage": 0.715,
+                "Basic_Attack_Damage": 0.187,
+                "Heavy_Attack_Damage": 0.306,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.605
+                "Ult_Damage": 0.2635
               },
               "sourceTemplate": {
                 "characterId": "1413",
                 "modal": "default"
               },
-              "sourceScoreMax": 84.094
+              "sourceScoreMax": 73.628
             },
             {
               "variantName": "1C 攻击",
-              "mainBuffScore": 10.8,
+              "mainBuffScore": 8.835372,
               "cost": 1,
               "mainStats": [
                 "攻击%"
@@ -10766,23 +10767,23 @@
               "weights": {
                 "Crit_Rate": 2.0,
                 "Crit_Damage": 1.0,
-                "Attack": 1.25,
+                "Attack": 1.09,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.13,
+                "Attack_Flat": 0.11,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.44,
-                "Heavy_Attack_Damage": 0.715,
+                "Basic_Attack_Damage": 0.187,
+                "Heavy_Attack_Damage": 0.306,
                 "Skill_Damage": 0.0,
-                "Ult_Damage": 0.605
+                "Ult_Damage": 0.2635
               },
               "sourceTemplate": {
                 "characterId": "1413",
                 "modal": "default"
               },
-              "sourceScoreMax": 83.393
+              "sourceScoreMax": 73.628
             }
           ]
         },
@@ -12073,6 +12074,215 @@
           ]
         },
         {
+          "presetName": "莉莉",
+          "variants": [
+            {
+              "variantName": "4C 暴击伤害",
+              "mainBuffScore": 5.37944,
+              "cost": 4,
+              "mainStats": [
+                "暴击伤害"
+              ],
+              "id": "xwuid:1512:default:4:暴击伤害",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.827
+            },
+            {
+              "variantName": "4C 生命",
+              "mainBuffScore": 5.379429,
+              "cost": 4,
+              "mainStats": [
+                "生命%"
+              ],
+              "id": "xwuid:1512:default:4:生命%",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.827
+            },
+            {
+              "variantName": "4C 治疗效果加成",
+              "mainBuffScore": 5.3794224,
+              "cost": 4,
+              "mainStats": [
+                "治疗效果加成"
+              ],
+              "id": "xwuid:1512:default:4:治疗效果加成",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.827
+            },
+            {
+              "variantName": "4C 暴击",
+              "mainBuffScore": 4.48283,
+              "cost": 4,
+              "mainStats": [
+                "暴击"
+              ],
+              "id": "xwuid:1512:default:4:暴击",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.827
+            },
+            {
+              "variantName": "3C 共鸣效率",
+              "mainBuffScore": 5.379424,
+              "cost": 3,
+              "mainStats": [
+                "共鸣效率"
+              ],
+              "id": "xwuid:1512:default:3:共鸣效率",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.827
+            },
+            {
+              "variantName": "3C 属性伤害加成/生命",
+              "mainBuffScore": 5.37942,
+              "cost": 3,
+              "mainStats": [
+                "属性伤害加成",
+                "生命%"
+              ],
+              "id": "xwuid:1512:default:3:属性伤害加成+生命%",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.827
+            },
+            {
+              "variantName": "1C 生命",
+              "mainBuffScore": 5.3879592,
+              "cost": 1,
+              "mainStats": [
+                "生命%"
+              ],
+              "id": "xwuid:1512:default:1:生命%",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.05,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0063,
+                "ER": 1.1,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.3168,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "sourceTemplate": {
+                "characterId": "1512",
+                "modal": "default"
+              },
+              "sourceScoreMax": 44.836
+            }
+          ]
+        },
+        {
           "presetName": "桃祈",
           "variants": [
             {
@@ -12889,7 +13099,7 @@
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.0,
-                "Basic_Attack_Damage": 0.055,
+                "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.737,
                 "Ult_Damage": 0.0
@@ -12918,7 +13128,7 @@
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.0,
-                "Basic_Attack_Damage": 0.055,
+                "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.737,
                 "Ult_Damage": 0.0
@@ -12948,7 +13158,7 @@
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.0,
-                "Basic_Attack_Damage": 0.055,
+                "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.737,
                 "Ult_Damage": 0.0
@@ -12977,7 +13187,7 @@
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.0,
-                "Basic_Attack_Damage": 0.055,
+                "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
                 "Skill_Damage": 0.737,
                 "Ult_Damage": 0.0
@@ -12995,24 +13205,24 @@
           "variants": [
             {
               "variantName": "4C 暴击伤害",
-              "mainBuffScore": 14.75,
+              "mainBuffScore": 9.661144,
               "cost": 4,
               "mainStats": [
                 "暴击伤害"
               ],
               "id": "xwuid:1610:default:4:暴击伤害",
               "weights": {
-                "Crit_Rate": 1.75,
+                "Crit_Rate": 2.1,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 0.96,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.11,
+                "Attack_Flat": 0.095,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.11,
-                "Heavy_Attack_Damage": 0.968,
+                "Basic_Attack_Damage": 0.0735,
+                "Heavy_Attack_Damage": 0.945,
                 "Skill_Damage": 0.0,
                 "Ult_Damage": 0.0
               },
@@ -13020,28 +13230,28 @@
                 "characterId": "1610",
                 "modal": "default"
               },
-              "sourceScoreMax": 85.873
+              "sourceScoreMax": 80.509
             },
             {
               "variantName": "4C 攻击",
-              "mainBuffScore": 12.825,
+              "mainBuffScore": 8.384682,
               "cost": 4,
               "mainStats": [
                 "攻击%"
               ],
               "id": "xwuid:1610:default:4:攻击%",
               "weights": {
-                "Crit_Rate": 1.75,
+                "Crit_Rate": 2.1,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 0.96,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.11,
+                "Attack_Flat": 0.095,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.11,
-                "Heavy_Attack_Damage": 0.968,
+                "Basic_Attack_Damage": 0.0735,
+                "Heavy_Attack_Damage": 0.945,
                 "Skill_Damage": 0.0,
                 "Ult_Damage": 0.0
               },
@@ -13049,28 +13259,28 @@
                 "characterId": "1610",
                 "modal": "default"
               },
-              "sourceScoreMax": 85.873
+              "sourceScoreMax": 80.509
             },
             {
               "variantName": "4C 暴击",
-              "mainBuffScore": 12.55,
+              "mainBuffScore": 8.202324,
               "cost": 4,
               "mainStats": [
                 "暴击"
               ],
               "id": "xwuid:1610:default:4:暴击",
               "weights": {
-                "Crit_Rate": 1.75,
+                "Crit_Rate": 2.1,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 0.96,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.11,
+                "Attack_Flat": 0.095,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.11,
-                "Heavy_Attack_Damage": 0.968,
+                "Basic_Attack_Damage": 0.0735,
+                "Heavy_Attack_Damage": 0.945,
                 "Skill_Damage": 0.0,
                 "Ult_Damage": 0.0
               },
@@ -13078,11 +13288,11 @@
                 "characterId": "1610",
                 "modal": "default"
               },
-              "sourceScoreMax": 85.873
+              "sourceScoreMax": 80.509
             },
             {
               "variantName": "3C 属性伤害加成/攻击",
-              "mainBuffScore": 11.5,
+              "mainBuffScore": 9.66113,
               "cost": 3,
               "mainStats": [
                 "属性伤害加成",
@@ -13090,17 +13300,17 @@
               ],
               "id": "xwuid:1610:default:3:属性伤害加成+攻击%",
               "weights": {
-                "Crit_Rate": 1.75,
+                "Crit_Rate": 2.1,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 0.96,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.11,
+                "Attack_Flat": 0.095,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.11,
-                "Heavy_Attack_Damage": 0.968,
+                "Basic_Attack_Damage": 0.0735,
+                "Heavy_Attack_Damage": 0.945,
                 "Skill_Damage": 0.0,
                 "Ult_Damage": 0.0
               },
@@ -13108,28 +13318,28 @@
                 "characterId": "1610",
                 "modal": "default"
               },
-              "sourceScoreMax": 82.623
+              "sourceScoreMax": 80.509
             },
             {
               "variantName": "1C 攻击",
-              "mainBuffScore": 10.8,
+              "mainBuffScore": 9.661086,
               "cost": 1,
               "mainStats": [
                 "攻击%"
               ],
               "id": "xwuid:1610:default:1:攻击%",
               "weights": {
-                "Crit_Rate": 1.75,
+                "Crit_Rate": 2.1,
                 "Crit_Damage": 1.0,
-                "Attack": 1.2,
+                "Attack": 0.96,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.11,
+                "Attack_Flat": 0.095,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.2,
-                "Basic_Attack_Damage": 0.11,
-                "Heavy_Attack_Damage": 0.968,
+                "Basic_Attack_Damage": 0.0735,
+                "Heavy_Attack_Damage": 0.945,
                 "Skill_Damage": 0.0,
                 "Ult_Damage": 0.0
               },
@@ -13137,7 +13347,7 @@
                 "characterId": "1610",
                 "modal": "default"
               },
-              "sourceScoreMax": 81.922
+              "sourceScoreMax": 80.509
             }
           ]
         },

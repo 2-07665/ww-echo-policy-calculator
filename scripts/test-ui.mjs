@@ -127,7 +127,7 @@ try {
   assert.equal(await page.locator('#weight-9').inputValue(),'0');
   assert.equal(await page.locator('#weight-11').inputValue(),'73.31');
   await page.locator('#preset-search').fill('XutheringWavesUID');
-  assert.equal(await page.locator('#preset-results button').count(),61);
+  assert.equal(await page.locator('#preset-results button').count(),62);
   await page.locator('#preset-search').fill('phantom');
   assert.equal(await page.locator('#preset-results button').count(),0, 'Variant names must not match preset searches');
   await page.locator('#preset-search').fill('Lucilla');
@@ -138,11 +138,11 @@ try {
   await page.locator('#preset-variant').selectOption(phantom);
   assert.equal(await page.locator('#scoring').inputValue(),'qq_bot');
   assert.equal(await page.locator('#scoring option:checked').innerText(),'XutheringWavesUID');
-  assert.equal(await page.locator('#preset option[value^="builtin:"]').count(),61);
+  assert.equal(await page.locator('#preset option[value^="builtin:"]').count(),62);
   assert.equal(await page.locator('#preset option:checked').innerText(),'Lucilla');
   assert.match(await page.locator('#preset-variant option:checked').innerText(),/Echo/);
   assert.equal(await page.locator('#preset-variant option').count(),18);
-  assert.deepEqual(await page.locator('#preset optgroup').first().locator('option').evaluateAll(es => es.slice(0,5).map(e => e.textContent.replace(' · Upcoming',''))),['Suoming','Hsin','Jingran','Qingxiao','Suisui']);
+  assert.deepEqual(await page.locator('#preset optgroup').first().locator('option').evaluateAll(es => es.slice(0,5).map(e => e.textContent.replace(' · Upcoming',''))),['Lily','Suoming','Hsin','Jingran','Qingxiao']);
   assert.equal(await page.locator('#main-score').inputValue(),'14.31');
   const appliedWeights = await page.locator('[data-weight]').evaluateAll(es => es.map(e => e.value));
   await page.reload(); await page.locator('#solve:not([disabled])').waitFor();
@@ -154,7 +154,7 @@ try {
   await page.locator('#preset-variant').selectOption('builtin:qq_bot:xwuid:1304:default:1:攻击%');
   assert.equal(await page.locator('#main-score').inputValue(),'7.2');
   await page.locator('#preset-search').fill('QQ Bot');
-  assert.equal(await page.locator('#preset-results button').count(),61);
+  assert.equal(await page.locator('#preset-results button').count(),62);
   await page.locator('#preset-search').fill('Jinhsi');
   await page.locator('[data-preset-id="builtin:qq_bot:xwuid:1304:default:4:暴击+暴击伤害"]').click();
   await page.locator('#preset-variant').selectOption('builtin:qq_bot:xwuid:1304:default:1:攻击%');

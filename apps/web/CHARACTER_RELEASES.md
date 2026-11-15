@@ -1,6 +1,6 @@
 # Character order
 
-Checked on 2026-10-19. `release_date` in [data/catalog.json](../../data/catalog.json)
+`release_date` in [data/catalog.json](../../data/catalog.json)
 records **first playable availability**, not
 rerun dates, resource IDs or the order in a downloaded template file. Every scoring
 system and global search use this same descending date order. Same-day characters
@@ -19,9 +19,9 @@ Sources:
 - [Qingxiao](https://wuwa.huijiwiki.com/wiki/%E6%B8%85%E5%AE%B5): 2026-08-20.
 - [Jingran](https://wuwa.huijiwiki.com/wiki/%E6%99%AF%E7%87%83): 2026-09-10.
 - [Hsin](https://wuwa.huijiwiki.com/wiki/%E5%BF%83): 2026-09-30.
-- [3.7 announcement](https://wuwa.huijiwiki.com/wiki/3.7%E7%89%88%E6%9C%AC%E3%80%8C%E9%95%9C%E9%94%81%E5%A6%84%E4%B8%96%EF%BC%8C%E5%BF%83%E7%85%A7%E7%BA%A2%E5%B0%98%E3%80%8D): Suoming is scheduled for 2026-10-22. The upstream preset is retained at the top and labeled “未实装 / Upcoming” before that date.
+- [3.7 announcement](https://wuwa.huijiwiki.com/wiki/3.7%E7%89%88%E6%9C%AC%E3%80%8C%E9%95%9C%E9%94%81%E5%A6%84%E4%B8%96%EF%BC%8C%E5%BF%83%E7%85%A7%E7%BA%A2%E5%B0%98%E3%80%8D) lists Suoming's debut on 2026-10-22.
+- [Official version 3.8 patch notes](https://wutheringwaves.kurogames.com/en/main/news/detail/5783) list Lily's debut with the 2026-11-12 update.
 
 Legacy aliases 雪豹/凌阳, 赤霞/炽霞, 桃祁/桃祈 and 坎特雷拉/坎特蕾拉 share dates.
-The UI has separate **preset** and **variant** selects: XutheringWavesUID presents
-61 preset groups, with 278 variants across those groups. The new snapshot replaces
-the former QQ Bot snapshot; neither old weights nor duplicate old entries are appended.
+The UI has separate **preset** and **variant** selects. XutheringWavesUID
+contains 62 preset groups with 285 variants.

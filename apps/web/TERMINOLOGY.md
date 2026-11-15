@@ -31,10 +31,10 @@ XutheringWavesUID and Wuwa Echo Tool weights were refreshed from the source snap
 - Linear: 1 variant.
 - Wuwa Echo Tool: 284 variants across 60 character groups.
 - MC Boost Assistant: 15 variants.
-- XutheringWavesUID: 278 variants across 61 character groups (64 distinct templates; 4 duplicate Rover templates merged).
+- XutheringWavesUID: 285 variants across 62 character groups (65 distinct templates after merging 4 duplicate Rover templates).
 - Fixed: no bundled named variants (default weights remain available).
 
-Total: **578 built-in variants**. Search accepts either Chinese or English character names. Custom presets are also searchable and stay separate from the built-ins.
+Total: **585 built-in variants**. Search accepts either Chinese or English character names. Custom presets are also searchable and stay separate from the built-ins.
 
 Wuwa Echo Tool mode labels follow `register.mode.*` in the upstream
 [8f292f5 dictionary](https://github.com/2-07665/WuwaEchoTool/blob/8f292f50f0df479689a57221dcc25c6b840aefcb/js/i18n-dictionaries.js).
@@ -46,11 +46,10 @@ Sequence and mode labels translate together, for example `0链 · 震谐模式` 
 for model defaults and reproducible updates.
 
 
-### XutheringWavesUID snapshot (2026-10-19)
+### XutheringWavesUID snapshot (2026-11-12)
 
-- Distribution: [IceHe/okww-xwuid-echo-score, commit 843cd078](https://github.com/IceHe/okww-xwuid-echo-score/blob/843cd0783af7ba2230b01f910d97de3e93d4e027/echo-score/xwuid_echo_data.py).
-- Original resources: `https://cnb.cool/loping151/XutheringWavesUID-Resources`, commit `c2bd6cd0036a1065ed56ac23243a7779c8f310e0`.
+- The snapshot uses commit `ce8fcc11c1c94e9360e1072e2e5594b55b4ceb56` from [XutheringWavesUID-Resources](https://cnb.cool/loping151/XutheringWavesUID-Resources).
 - Decoded source data and attribution: `scripts/convert_weights/sources/xwuid.json`. Regenerate with `python3 scripts/convert_weights/generate_qq_bot_presets.py`.
-- All 68 source templates are covered, including Lucilla's four modes; four identical male/female Rover templates are deduplicated. Each generated variant explicitly stores all 13 weights and its raw main-stat score. Damage-type weights multiply `sub_props[技能伤害加成]` by the corresponding `skill_weight`.
+- All 69 source templates are covered, including Lily and Lucilla's four modes. Four identical male/female Rover templates are deduplicated. Each generated variant explicitly stores all 13 weights and its raw main-stat score. Damage-type weights multiply `sub_props[技能伤害加成]` by the corresponding `skill_weight`.
 - The existing `qq_bot` scorer and saved custom-preset format remain compatible. This update imports weights, not the upstream scoring algorithm: Echo Studio still normalizes the selected main stat plus the best five substats to 50, with the solver's integer quantization. Upstream instead uses its per-cost `score_max` and truncates each contribution to two decimals; displayed scores can differ. Upstream denominators are retained as `sourceScoreMax` for reference.
 - New character translations use the [Wuwa Wiki roster](https://wuwa.wiki/en/codex/resonators). Mode terminology: [Glacio Chafe](https://wuwa.wiki/en/codex/tutorials/31004), [Song of Feathered Trace](https://wuwa.wiki/en/codex/items/50033001). Main/Sub DPS and XWUID are descriptions of author-defined templates, not in-game names.

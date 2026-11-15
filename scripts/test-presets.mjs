@@ -5,8 +5,8 @@ const pack = JSON.parse(await readFile(new URL('../data/echo-data.json',import.m
 const sources = pack.presets;
 setCharacterData(pack.characters);
 const presets = buildPresetList(sources);
-assert.equal(presets.length,578);
-assert.equal(new Set(presets.map(p => p.id)).size,578);
+assert.equal(presets.length,585);
+assert.equal(new Set(presets.map(p => p.id)).size,presets.length);
 for (const scoring of Object.keys(sources)) {
   const items = presets.filter(p => p.scoring === scoring);
   assert.equal(new Set(items.map(p => p.groupId)).size,sources[scoring].presets.length);
@@ -18,8 +18,8 @@ for (const scoring of Object.keys(sources)) {
   }
 }
 const groups = [...new Map(presets.filter(p => p.scoring === 'qq_bot').map(p => [p.groupId,p])).values()];
-assert.equal(groups.length,61);
-assert.deepEqual(groups.slice(0,5).map(p => p.character),['锁暝','心','景燃','清宵','穗穗']);
+assert.equal(groups.length,62);
+assert.deepEqual(groups.slice(0,5).map(p => p.character),['莉莉','锁暝','心','景燃','清宵']);
 assert.equal(groups.at(-1).character,'角色');
 assert.equal(upcoming('锁暝','2026-10-19'),true);
 assert.equal(upcoming('锁暝','2026-10-22'),false);
