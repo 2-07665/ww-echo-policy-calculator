@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用量统计 · Echo Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10161d;color:#eef3f8;font:15px/1.6 system-ui;font-variant-numeric:tabular-nums}
+main{max-width:1150px;margin:auto;padding:6vh 4vw}small{letter-spacing:.18em;color:#7ee2ce}
+h1{margin:4px 0 20px;font-size:30px}h2{font-size:17px;margin:26px 0 12px}
+form,nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,button,select,article,.panel{background:#1a242f;border:1px solid #34414f;border-radius:10px;padding:11px 15px;font:inherit;color:inherit}
+button,select{cursor:pointer}button[type=submit]{background:#7ee2ce;color:#102322;font-weight:bold}
+input{width:min(100%,320px)}p,th,label{color:#adbdce;font-size:14px}#message{color:#ffbc86}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-top:18px}
+strong{font-size:24px;display:block}.panel{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px}
+td,th{text-align:right;padding:9px;border-bottom:1px solid #34414f}th:first-child,td:first-child{text-align:left}
+#chart{height:132px;display:flex;gap:3px;align-items:end}
+.bar{flex:1;background:#69cab9;border-radius:3px 3px 0 0;max-width:60px;margin:auto auto 0}
+#axis{display:flex;justify-content:space-between;color:#adbdce;font-size:13px;margin-top:8px}
+</style>
+<main>
+<small>ECHO STUDIO / SERVER</small>
+<h1>用量统计</h1>
+<form><input aria-label="统计密钥" type="password" required autocomplete="off" placeholder="请输入统计密钥"><button type="submit">查看统计</button></form>
+<p id="message" role="status"></p>
+<section hidden>
+<nav><select aria-label="统计周期"><option value="1">今天</option><option value="7" selected>近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option></select>
+<button id="refresh">刷新</button><button id="logout">退出</button><label id="stamp"></label></nav>
+<div id="cards"></div>
+<h2>每日受理求解</h2>
+<div class="panel"><div id="chart"></div><div id="axis"></div></div>
+<h2>每日明细</h2>
+<div class="panel"><table><thead></thead><tbody></tbody></table></div>
+<p>按 UTC 自然日汇总，包含今天。初始化按 bootstrap 请求计数，刷新会重复计算。预览只计成功请求。求解按受理日统计，成功和失败按结束日统计。平均耗时包含成功任务的排队时间。限流与繁忙包含预览和求解。未采集的日期显示为零。</p>
+</section>
+</main>
+<script>
+const $ = selector => document.querySelector(selector);
+let data, key = '';
+const fields = {bootstrap:'初始化', previews:'预览', solves:'求解', upgrade:'强化', reroll:'重抽', joint:'联合',
+  cached:'缓存命中', shared:'共享构建', completed:'成功', failed:'失败', quota:'限流', busy:'繁忙'};
+function add(parent, tag, value) {
+  const el = document.createElement(tag);
+  el.textContent = value;
+  parent.append(el);
+  return el;
+}
+function render() {
+  const count = Number($('select').value);
+  const total = {}, rows = [];
+  for (let day = data.today - count + 1; day <= data.today; day++) {
+    const d = {...data.days[day]};
+    d.date = new Date(day * 86400000).toISOString().slice(0,10);
+    d.solves = (d.upgrade || 0) + (d.reroll || 0) + (d.joint || 0);
+    for (const k of [...Object.keys(fields), 'elapsed_ms']) total[k] = (total[k] || 0) + (d[k] || 0);
+    rows.push(d);
+  }
+  $('#cards').replaceChildren();
+  for (const [label,value] of [
+    ['初始化',total.bootstrap],['预览',total.previews],['受理求解',total.solves],
+    ['缓存命中率',total.solves ? (100 * total.cached / total.solves).toFixed(1)+'%' : '—'],
+    ['平均耗时',total.completed ? Math.round(total.elapsed_ms / total.completed)+' ms' : '—'],
+    ['失败',total.failed],['限流',total.quota],['繁忙',total.busy]]) {
+    const card = add($('#cards'),'article',label);
+    add(card,'strong',value);
+  }
+  const peak = Math.max(...rows.map(r => r.solves));
+  $('#chart').replaceChildren();
+  for (const r of rows) {
+    const bar = add($('#chart'),'div','');
+    bar.className = 'bar';
+    bar.style.height = (100 * r.solves / (peak || 1)) + '%';
+    bar.title = r.date + ' · ' + r.solves;
+  }
+  $('#axis').replaceChildren();
+  for (const text of [rows[0].date,'峰值 ' + peak,rows.at(-1).date]) add($('#axis'),'span',text);
+  $('thead').replaceChildren();
+  const head = add($('thead'),'tr','');
+  for (const title of ['日期',...Object.values(fields)]) add(head,'th',title);
+  $('tbody').replaceChildren();
+  for (const r of rows.reverse()) {
+    const tr = add($('tbody'),'tr','');
+    add(tr,'td',r.date);
+    for (const k of Object.keys(fields)) add(tr,'td',r[k] || 0);
+  }
+}
+async function refresh() {
+  $('button[type=submit]').disabled = $('#refresh').disabled = true;
+  $('#message').textContent = '正在读取…';
+  try {
+    const res = await fetch('/api/admin/usage',{headers:{Authorization:'Bearer '+key},redirect:'error'});
+    if (!res.ok) throw Error(res.status === 401 ? '统计密钥无效或未配置' : '读取失败');
+    data = await res.json();
+    render();
+    $('form').hidden = true;
+    $('form').style.display = 'none';
+    $('section').hidden = false;
+    $('#stamp').textContent = '更新于 ' + new Date().toISOString().slice(0,19).replace('T',' ') + ' UTC';
+    $('#message').textContent = '';
+  } catch (e) { $('#message').textContent = e.message; }
+  finally { $('button[type=submit]').disabled = $('#refresh').disabled = false; }
+}
+$('form').onsubmit = e => {
+  e.preventDefault();
+  key = $('input').value.trim();
+  $('input').value = '';
+  refresh();
+};
+$('select').onchange = render;
+$('#refresh').onclick = refresh;
+$('#logout').onclick = () => location.reload();
+</script>
+</html>

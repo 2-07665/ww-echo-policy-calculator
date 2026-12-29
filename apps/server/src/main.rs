@@ -1,5 +1,6 @@
 mod access;
 mod scheduler;
+mod usage;
 use access::Access;
 use axum::{
     Json, Router,
@@ -14,7 +15,14 @@ use std::{net::SocketAddr, sync::Arc};
 fn error(status: StatusCode, e: AppError) -> Response {
     (status, [(header::CACHE_CONTROL, "no-store")], Json(e)).into_response()
 }
-fn rejected(e: Rejection) -> Response {
+fn rejected(state: &Scheduler, e: Rejection) -> Response {
+    state.usage.record(|d| {
+        if e.code == "busy" {
+            d.busy += 1
+        } else {
+            d.quota += 1
+        }
+    });
     (
         StatusCode::TOO_MANY_REQUESTS,
         [
@@ -71,7 +79,7 @@ async fn solve(
     }
     match state.submit(request, ip, admin) {
         Ok(v) => (StatusCode::ACCEPTED, Json(v)).into_response(),
-        Err(e) => rejected(e),
+        Err(e) => rejected(&state, e),
     }
 }
 async fn poll(
@@ -106,15 +114,46 @@ async fn preview(
         Err(e) => return error(StatusCode::UNAUTHORIZED, e),
     };
     if let Err(e) = state.charge_request(ip, admin) {
-        return rejected(e);
+        return rejected(&state, e);
     }
     match body {
         Ok(Json(r)) => match echo_app::preview(&r) {
-            Ok(v) => Json(v).into_response(),
+            Ok(v) => {
+                state.usage.record(|d| d.previews += 1);
+                Json(v).into_response()
+            }
             Err(e) => error(StatusCode::UNPROCESSABLE_ENTITY, e),
         },
         Err(e) => error(StatusCode::BAD_REQUEST, AppError::input(e.body_text())),
     }
+}
+async fn usage_page() -> impl IntoResponse {
+    const POLICY: &str = concat!(
+        "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; ",
+        "connect-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'"
+    );
+    (
+        [
+            (header::CACHE_CONTROL, "no-store"),
+            (header::CONTENT_SECURITY_POLICY, POLICY),
+        ],
+        axum::response::Html(include_str!("usage.html")),
+    )
+}
+async fn usage_report(
+    State(state): State<Arc<Scheduler>>,
+    headers: HeaderMap,
+) -> impl IntoResponse {
+    let response = if Access::authorized(&state.usage.hashes, &headers) {
+        Json(state.usage.snapshot()).into_response()
+    } else {
+        (
+            StatusCode::UNAUTHORIZED,
+            Json(serde_json::json!({"code":"invalid_key"})),
+        )
+            .into_response()
+    };
+    ([(header::CACHE_CONTROL, "no-store")], response)
 }
 fn app(state: Arc<Scheduler>) -> Router {
     let data = Arc::new(echo_app::data::DataStore::new(
@@ -124,7 +163,10 @@ fn app(state: Arc<Scheduler>) -> Router {
 }
 fn app_with_data(state: Arc<Scheduler>, data: Arc<echo_app::data::DataStore>) -> Router {
     let export_data = data.clone();
+    let visits = state.clone();
     Router::new()
+        .route("/admin/usage", get(usage_page))
+        .route("/api/admin/usage", get(usage_report))
         .route(
             "/api/health",
             get(|| async {
@@ -135,7 +177,9 @@ fn app_with_data(state: Arc<Scheduler>, data: Arc<echo_app::data::DataStore>) ->
             "/api/bootstrap",
             get(move || {
                 let data = data.clone();
+                let visits = visits.clone();
                 async move {
+                    visits.usage.record(|d| d.bootstrap += 1);
                     let (pack, status) = tokio::task::spawn_blocking(move || data.snapshot())
                         .await
                         .expect("data loader");
@@ -294,7 +338,27 @@ async fn main() {
         return;
     }
     let address = std::env::var("ECHO_BIND").unwrap_or_else(|_| "127.0.0.1:3000".into());
-    let state = Scheduler::new(Settings::from_env(), Access::from_env());
+    let state = Scheduler::with_usage(
+        Settings::from_env(),
+        Access::from_env(),
+        usage::Usage::from_env(),
+    );
+    let writer = state.clone();
+    let (stop, shutdown) = std::sync::mpsc::channel::<()>();
+    let worker = std::thread::spawn(move || {
+        loop {
+            let done = !matches!(
+                shutdown.recv_timeout(std::time::Duration::from_secs(30)),
+                Err(std::sync::mpsc::RecvTimeoutError::Timeout)
+            );
+            if let Err(err) = writer.usage.flush() {
+                eprintln!("usage save failed: {err}");
+            }
+            if done {
+                break;
+            }
+        }
+    });
     let listener = tokio::net::TcpListener::bind(&address)
         .await
         .expect("cannot bind ECHO_BIND");
@@ -304,10 +368,19 @@ async fn main() {
         app(state).into_make_service_with_connect_info::<SocketAddr>(),
     )
     .with_graceful_shutdown(async {
+        #[cfg(unix)]
+        {
+            use tokio::signal::unix::{SignalKind, signal};
+            let mut term = signal(SignalKind::terminate()).expect("SIGTERM handler");
+            tokio::select! { _=term.recv()=>{}, _=tokio::signal::ctrl_c()=>{} }
+        }
+        #[cfg(not(unix))]
         tokio::signal::ctrl_c().await.ok();
     })
     .await
     .expect("HTTP server failed");
+    drop(stop);
+    worker.join().expect("statistics writer");
 }
 
 #[cfg(test)]

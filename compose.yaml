@@ -6,6 +6,8 @@ services:
       - "127.0.0.1:3000:3000"
     environment:
       ECHO_DATA_FILE: "/data/echo-data.json"
+      ECHO_USAGE_FILE: "/usage/daily.json"
+      ECHO_USAGE_KEY_HASH: "${ECHO_USAGE_KEY_HASH:-}"
       ECHO_BIND: "0.0.0.0:3000"
       ECHO_ADMIN_KEY_HASHES: "${ECHO_ADMIN_KEY_HASHES:-}"
       ECHO_TRUSTED_PROXIES: "172.30.77.1"
@@ -17,6 +19,7 @@ services:
       ECHO_MAX_TRANSITIONS: "24000000"
     volumes:
       - ./data:/data:ro
+      - usage:/usage
     mem_limit: 2g
     cpus: 2
     security_opt:
@@ -31,3 +34,6 @@ networks:
       config:
         - subnet: 172.30.77.0/24
           gateway: 172.30.77.1
+
+volumes:
+  usage:

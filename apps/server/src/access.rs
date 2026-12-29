@@ -77,6 +77,9 @@ impl Access {
         }
     }
     pub fn admin(&self, headers: &HeaderMap) -> bool {
+        Self::authorized(&self.hashes, headers)
+    }
+    pub fn authorized(hashes: &[String], headers: &HeaderMap) -> bool {
         let Some(key) = headers
             .get("authorization")
             .and_then(|h| h.to_str().ok())
@@ -88,7 +91,7 @@ impl Access {
             return false;
         }
         let hash = digest(key);
-        self.hashes.iter().any(|h| {
+        hashes.iter().any(|h| {
             h.bytes()
                 .zip(hash.bytes())
                 .fold(0u8, |v, (a, b)| v | (a ^ b))

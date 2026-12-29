@@ -823,10 +823,11 @@ source = "git+https://github.com/2-07665/echo-policy?rev=72ec29f7346640ba3d660eb
 
 [[package]]
 name = "echo_server"
-version = "3.1.0"
+version = "3.1.1"
 dependencies = [
  "axum",
  "echo_app",
+ "serde",
  "serde_json",
  "sha2",
  "tokio",

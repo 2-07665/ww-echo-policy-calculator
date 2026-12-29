@@ -73,6 +73,7 @@ struct Inner {
 pub struct Scheduler {
     inner: Mutex<Inner>,
     pub access: Access,
+    pub usage: crate::usage::Usage,
     settings: Settings,
     build: Arc<Semaphore>,
     query: Arc<Semaphore>,
@@ -91,8 +92,13 @@ fn busy() -> Rejection {
     }
 }
 impl Scheduler {
+    #[cfg(test)]
     pub fn new(settings: Settings, access: Access) -> Arc<Self> {
+        Self::with_usage(settings, access, Default::default())
+    }
+    pub fn with_usage(settings: Settings, access: Access, usage: crate::usage::Usage) -> Arc<Self> {
         Arc::new(Self {
+            usage,
             inner: Mutex::default(),
             access,
             settings,
@@ -188,6 +194,18 @@ impl Scheduler {
                 finished: None,
             },
         );
+        self.usage.record(|d| {
+            match request.config.mode {
+                echo_app::Mode::Upgrade => d.upgrade += 1,
+                echo_app::Mode::Reroll => d.reroll += 1,
+                echo_app::Mode::Joint => d.joint += 1,
+            }
+            if cached.is_some() {
+                d.cached += 1;
+            } else if !cold {
+                d.shared += 1;
+            }
+        });
         let receiver = if cold {
             let (tx, rx) = watch::channel(None);
             inner.pending.insert(key.clone(), rx.clone());
@@ -246,6 +264,14 @@ impl Scheduler {
             };
             let mut inner = this.inner.lock().unwrap();
             let job = inner.jobs.get_mut(&job_id).unwrap();
+            this.usage.record(|d| {
+                if result.is_ok() {
+                    d.completed += 1;
+                    d.elapsed_ms += now.elapsed().as_millis() as u64;
+                } else {
+                    d.failed += 1;
+                }
+            });
             match result {
                 Ok(v) => {
                     job.result = Some(v);

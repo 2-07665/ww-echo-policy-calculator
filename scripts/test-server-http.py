@@ -9,6 +9,7 @@ import socket
 import statistics
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -25,6 +26,10 @@ with socket.socket() as sock:
     port = sock.getsockname()[1]
 env = dict(os.environ, ECHO_BIND=f'127.0.0.1:{port}', ECHO_TRUSTED_PROXIES='127.0.0.1',
            ECHO_ADMIN_KEY_HASHES=digest, ECHO_QUOTA_JOINT='1', ECHO_REQUESTS_PER_MINUTE='10000')
+usage_dir = tempfile.TemporaryDirectory()
+usage_key = os.urandom(32).hex()
+env.update(ECHO_USAGE_FILE=os.path.join(usage_dir.name, 'daily.json'),
+           ECHO_USAGE_KEY_HASH=hashlib.sha256(usage_key.encode()).hexdigest())
 process = subprocess.Popen([binary], env=env, stdout=subprocess.DEVNULL)
 base = f'http://127.0.0.1:{port}'
 def call(path, body=None, ip='192.0.2.1', token=None):
@@ -77,6 +82,18 @@ try:
         assert finish(job)['cached']
         times.append((time.monotonic()-start)*1000)
     finish(cold)
+    assert call('admin/usage')[0] == call('admin/usage', token=key)[0] == 401
+    assert call('auth', {}, token=usage_key)[0] == 401
+    assert call('preview', request)[0] == 200
+    status, report, headers = call('admin/usage', token=usage_key)
+    assert status == 200 and headers.get('cache-control') == 'no-store'
+    days = list(report['days'].values())
+    def count(field):
+        return sum(d[field] for d in days)
+    assert count('bootstrap') == count('previews') == 1
+    assert count('completed') == count('joint') == 57
+    assert count('cached') + count('shared') == 54
+    assert count('quota') == 2 and count('failed') == count('busy') == 0
     memory=[]
     try:
         with open(f'/proc/{process.pid}/status') as f:
