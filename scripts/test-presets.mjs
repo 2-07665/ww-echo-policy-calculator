@@ -5,7 +5,9 @@ const pack = JSON.parse(await readFile(new URL('../data/echo-data.json',import.m
 const sources = pack.presets;
 setCharacterData(pack.characters);
 const presets = buildPresetList(sources);
-assert.equal(presets.length,585);
+const expectedIds = Object.entries(sources).flatMap(([scoring,source]) =>
+  source.presets.flatMap(group => group.variants.map(v => `builtin:${scoring}:${v.id}`)));
+assert.deepEqual(presets.map(p => p.id).sort(),expectedIds.sort());
 assert.equal(new Set(presets.map(p => p.id)).size,presets.length);
 for (const scoring of Object.keys(sources)) {
   const items = presets.filter(p => p.scoring === scoring);
@@ -17,10 +19,8 @@ for (const scoring of Object.keys(sources)) {
     assert.equal(Object.keys(p.weights).length,13,`Incomplete weights: ${p.id}`);
   }
 }
-const groups = [...new Map(presets.filter(p => p.scoring === 'qq_bot').map(p => [p.groupId,p])).values()];
-assert.equal(groups.length,62);
-assert.deepEqual(groups.slice(0,5).map(p => p.character),['莉莉','锁暝','心','景燃','清宵']);
-assert.equal(groups.at(-1).character,'角色');
+const dates = presets.map(p => releaseDate(p.character));
+assert.deepEqual(dates,[...dates].sort().reverse(),'Global search is not newest first');
 assert.equal(upcoming('锁暝','2026-10-19'),true);
 assert.equal(upcoming('锁暝','2026-10-22'),false);
 assert.equal(releaseDate('雪豹'),releaseDate('凌阳'));
@@ -28,11 +28,8 @@ assert.equal(releaseDate('雷主'),'2026-07-10');
 assert.equal(releaseDate('风主'),'2025-03-27');
 const second = presets.find(p => p.id === 'builtin:wuwa_echo_tool:0:1');
 assert.equal(second.character,'今汐');
-assert.equal(second.weights.Crit_Rate,189);
-assert.equal(second.weights.Skill_Damage,73.31);
-const lucilla = presets.filter(p => p.groupId === 'builtin:qq_bot:group:洛瑟菈');
-assert.equal(lucilla.length,18);
-assert.equal(new Set(lucilla.map(p => p.sourceTemplate.modal)).size,4);
+const jinhsi = sources.wuwa_echo_tool.presets.find(g => g.presetName === '今汐');
+assert.deepEqual(second.weights,{...jinhsi.variants[0].weights,...jinhsi.variants.find(v => v.id === '0:1').weights});
 const custom = {name:'Personal',scoring:'qq_bot',weights:second.weights};
 const last = buildPresetList(sources,[custom]).at(-1);
 assert.equal(last.id,'custom:qq_bot:Personal');

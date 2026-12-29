@@ -17,8 +17,9 @@ class XwuidPresetsTest(unittest.TestCase):
 
     def test_reproducible_and_complete(self):
         self.assertEqual(build_presets(DEFAULT_INPUT_SNAPSHOT), self.output)
-        self.assertEqual(len(self.output['presets']), 62)
-        self.assertEqual(len(self.variants), 285)
+        names = [g['presetName'] for g in self.output['presets']]
+        self.assertTrue(names)
+        self.assertEqual(len(names), len(set(names)))
         self.assertEqual(len({v['id'] for v in self.variants}), len(self.variants))
         # Every source mode is represented, including both identical Rover forms.
         for character, modes in self.source['templates'].items():
@@ -30,8 +31,8 @@ class XwuidPresetsTest(unittest.TestCase):
                 for cost in [1, 3, 4]:
                     fixed = '生命' if cost == 1 else '攻击'
                     expected = {k for k, value in template['main_props'][str(cost)].items() if value > 0 and k != fixed}
-                    actual = {name for v in represented if v['cost'] == cost for name in v['mainStats']}
-                    self.assertEqual(actual, expected)
+                    actual = [name for v in represented if v['cost'] == cost for name in v['mainStats']]
+                    self.assertCountEqual(actual, expected)
 
     def test_all_weights_and_main_scores_match_source(self):
         direct = {'Crit_Rate':'暴击', 'Crit_Damage':'暴击伤害', 'Attack':'攻击%',
@@ -57,13 +58,10 @@ class XwuidPresetsTest(unittest.TestCase):
                 self.assertEqual(D(v['mainBuffScore']), D(main[name])*D(main_values[cost][name])+fixed, v['id'])
             self.assertEqual(v['sourceScoreMax'], template['score_max'][[1,3,4].index(cost)])
 
-    def test_changed_jinhsi_weights_and_lucilla_modes(self):
-        jinhsi = next(g for g in self.output['presets'] if g['presetName'] == '今汐')
-        self.assertEqual(jinhsi['variants'][0]['weights']['ER'], .25)
-        self.assertEqual(jinhsi['variants'][0]['weights']['Skill_Damage'], .715)
+    def test_lucilla_modes(self):
         lucilla = next(g for g in self.output['presets'] if g['presetName'] == '洛瑟菈')
         modes = {v['sourceTemplate']['modal']:v['weights'] for v in lucilla['variants']}
-        self.assertEqual(set(modes), {'default','featherfall','phantom','phantom-featherfall'})
+        self.assertEqual(set(modes), set(self.source['templates']['1109']))
         self.assertNotEqual(modes['default'], modes['phantom'])
         self.assertNotEqual(modes['default'], modes['featherfall'])
 

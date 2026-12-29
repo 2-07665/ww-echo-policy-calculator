@@ -38,7 +38,7 @@ for (const mode of new Set(roles.flatMap(r => r.modes.map(m => m.mode)))) {
   const labels = JSON.parse(match[1]);
   modes[mode] = {zh:labels[1],en:labels[2]};
 }
-const snapshot = {source:{repository:'https://github.com/2-07665/WuwaEchoTool',
+const snapshot = {source:{repository:'https://github.com/GQin404/WuwaEchoTool',
   commit:execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),
   file:'js/base.js',sha256:crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'),
   defaults:{extraEnergy:0,referenceHealth:40000}},modes,roles};

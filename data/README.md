@@ -41,10 +41,12 @@ mv /opt/echo-studio/data/echo-data.next.json /opt/echo-studio/data/echo-data.jso
 
 1. 用 `scripts/convert_weights/` 中的脚本更新权重源文件，参见[权重快照说明](../scripts/convert_weights/sources/README.md)。
 2. 在 [catalog.json](catalog.json) 中补充新角色的英文名、实装日期、变体英文名和说明。日期未知时可以留空，该角色会排在已知日期的角色之后。
-3. 用新的版本号生成数据包并运行检查：
+3. 用新的版本号生成数据包并运行检查。测试会对照源快照和数据包验证预设覆盖范围，增减角色或变体时无需在测试和文档中维护总数。
 
    ```bash
    python3 scripts/build-data-pack.py --version 2026.10.20.1
+   python3 scripts/convert_weights/test_xwuid_presets.py
+   python3 scripts/convert_weights/test_wuwa_echo_tool_presets.py
    python3 scripts/test-data-pack.py
    node scripts/test-presets.mjs
    node scripts/test-i18n.mjs

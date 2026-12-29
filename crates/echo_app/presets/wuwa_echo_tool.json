@@ -534,7 +534,7 @@
       ]
     },
     {
-      "presetName": "雪豹",
+      "presetName": "凌阳",
       "variants": [
         {
           "variantName": "0-2链",
@@ -2817,23 +2817,155 @@
       "presetName": "露西",
       "variants": [
         {
-          "variantName": "0-6链",
+          "variantName": "0链 · 暗网深潜・完整循环",
           "weights": {
-            "Crit_Rate": 189.0,
-            "Crit_Damage": 189.0,
-            "Attack": 116.0,
+            "Crit_Rate": 112.67,
+            "Crit_Damage": 100.15,
+            "Attack": 67.49,
             "Defence": 0.0,
             "HP": 0.0,
-            "Attack_Flat": 60.0,
+            "Attack_Flat": 34.91,
             "Defence_Flat": 0.0,
             "HP_Flat": 0.0,
             "ER": 62.0,
-            "Basic_Attack_Damage": 95.12,
-            "Heavy_Attack_Damage": 2.32,
-            "Skill_Damage": 4.64,
-            "Ult_Damage": 8.12
+            "Basic_Attack_Damage": 2.67,
+            "Heavy_Attack_Damage": 56.6,
+            "Skill_Damage": 6.03,
+            "Ult_Damage": 0.0
           },
           "presetIntro": "该权重由脚本自动转换，请注意鉴别。"
+        },
+        {
+          "variantName": "1链 · 暗网深潜・完整循环",
+          "weights": {
+            "Crit_Rate": 116.27,
+            "Crit_Damage": 103.36,
+            "Attack": 64.49,
+            "Attack_Flat": 33.36,
+            "Basic_Attack_Damage": 2.75,
+            "Heavy_Attack_Damage": 58.41,
+            "Skill_Damage": 6.22
+          }
+        },
+        {
+          "variantName": "2链 · 暗网深潜・完整循环",
+          "weights": {
+            "Crit_Rate": 119.14,
+            "Crit_Damage": 105.9,
+            "Attack": 66.08,
+            "Attack_Flat": 34.18,
+            "Basic_Attack_Damage": 2.24,
+            "Heavy_Attack_Damage": 62.74,
+            "Skill_Damage": 5.07
+          }
+        },
+        {
+          "variantName": "3链 · 暗网深潜・完整循环",
+          "weights": {
+            "Crit_Rate": 118.17,
+            "Crit_Damage": 85.0,
+            "Attack": 60.42,
+            "Attack_Flat": 31.25,
+            "Basic_Attack_Damage": 1.55,
+            "Heavy_Attack_Damage": 58.4,
+            "Skill_Damage": 3.49
+          }
+        },
+        {
+          "variantName": "4-5链 · 暗网深潜・完整循环",
+          "weights": {
+            "Crit_Rate": 122.06,
+            "Crit_Damage": 87.86,
+            "Attack": 62.42,
+            "Attack_Flat": 32.29,
+            "Basic_Attack_Damage": 1.48,
+            "Heavy_Attack_Damage": 55.91,
+            "Skill_Damage": 3.35
+          }
+        },
+        {
+          "variantName": "6链 · 暗网深潜・完整循环",
+          "weights": {
+            "Crit_Rate": 114.2,
+            "Crit_Damage": 81.8,
+            "Attack": 58.3,
+            "Attack_Flat": 30.16,
+            "Basic_Attack_Damage": 1.01,
+            "Heavy_Attack_Damage": 53.4,
+            "Skill_Damage": 2.28
+          }
+        },
+        {
+          "variantName": "0链 · 网络行者・速切",
+          "weights": {
+            "Crit_Rate": 61.37,
+            "Crit_Damage": 54.55,
+            "Attack": 36.76,
+            "Attack_Flat": 19.01,
+            "Basic_Attack_Damage": 4.36,
+            "Heavy_Attack_Damage": 28.41,
+            "Skill_Damage": 9.85
+          }
+        },
+        {
+          "variantName": "1链 · 网络行者・速切",
+          "weights": {
+            "Crit_Rate": 64.64,
+            "Crit_Damage": 57.46,
+            "Attack": 35.85,
+            "Attack_Flat": 18.54,
+            "Basic_Attack_Damage": 4.59,
+            "Heavy_Attack_Damage": 29.92,
+            "Skill_Damage": 10.38
+          }
+        },
+        {
+          "variantName": "2链 · 网络行者・速切",
+          "weights": {
+            "Crit_Rate": 68.04,
+            "Crit_Damage": 60.48,
+            "Attack": 37.74,
+            "Attack_Flat": 19.52,
+            "Basic_Attack_Damage": 3.78,
+            "Heavy_Attack_Damage": 35.72,
+            "Skill_Damage": 8.55
+          }
+        },
+        {
+          "variantName": "3链 · 网络行者・速切",
+          "weights": {
+            "Crit_Rate": 65.4,
+            "Crit_Damage": 46.19,
+            "Attack": 33.22,
+            "Attack_Flat": 17.18,
+            "Basic_Attack_Damage": 2.44,
+            "Heavy_Attack_Damage": 35.03,
+            "Skill_Damage": 5.52
+          }
+        },
+        {
+          "variantName": "4-5链 · 网络行者・速切",
+          "weights": {
+            "Crit_Rate": 69.79,
+            "Crit_Damage": 49.29,
+            "Attack": 35.45,
+            "Attack_Flat": 18.34,
+            "Basic_Attack_Damage": 2.37,
+            "Heavy_Attack_Damage": 33.98,
+            "Skill_Damage": 5.35
+          }
+        },
+        {
+          "variantName": "6链 · 网络行者・速切",
+          "weights": {
+            "Crit_Rate": 61.19,
+            "Crit_Damage": 42.54,
+            "Attack": 30.91,
+            "Attack_Flat": 15.99,
+            "Basic_Attack_Damage": 1.57,
+            "Heavy_Attack_Damage": 31.6,
+            "Skill_Damage": 3.56
+          }
         }
       ]
     },
@@ -2841,23 +2973,263 @@
       "presetName": "丽贝卡",
       "variants": [
         {
-          "variantName": "0-6链",
+          "variantName": "0链 · 快速协奏・提前收枪",
           "weights": {
-            "Crit_Rate": 189.0,
-            "Crit_Damage": 189.0,
-            "Attack": 116.0,
+            "Crit_Rate": 120.63,
+            "Crit_Damage": 91.91,
+            "Attack": 58.65,
             "Defence": 0.0,
             "HP": 0.0,
-            "Attack_Flat": 60.0,
+            "Attack_Flat": 30.33,
             "Defence_Flat": 0.0,
             "HP_Flat": 0.0,
             "ER": 62.0,
-            "Basic_Attack_Damage": 95.12,
-            "Heavy_Attack_Damage": 2.32,
-            "Skill_Damage": 4.64,
-            "Ult_Damage": 8.12
+            "Basic_Attack_Damage": 45.11,
+            "Heavy_Attack_Damage": 0.0,
+            "Skill_Damage": 13.36,
+            "Ult_Damage": 17.96
           },
           "presetIntro": "该权重由脚本自动转换，请注意鉴别。"
+        },
+        {
+          "variantName": "1链 · 快速协奏・提前收枪",
+          "weights": {
+            "Crit_Rate": 127.47,
+            "Crit_Damage": 97.12,
+            "Attack": 61.97,
+            "Attack_Flat": 32.05,
+            "Basic_Attack_Damage": 53.13,
+            "Skill_Damage": 12.28,
+            "Ult_Damage": 16.51
+          }
+        },
+        {
+          "variantName": "2链 · 快速协奏・提前收枪",
+          "weights": {
+            "Crit_Rate": 132.03,
+            "Crit_Damage": 100.59,
+            "Attack": 64.19,
+            "Attack_Flat": 33.2,
+            "Basic_Attack_Damage": 50.03,
+            "Skill_Damage": 11.57,
+            "Ult_Damage": 15.55
+          }
+        },
+        {
+          "variantName": "3链 · 快速协奏・提前收枪",
+          "weights": {
+            "Crit_Rate": 137.07,
+            "Crit_Damage": 104.44,
+            "Attack": 66.64,
+            "Attack_Flat": 34.47,
+            "Basic_Attack_Damage": 46.94,
+            "Skill_Damage": 10.77,
+            "Ult_Damage": 23.18
+          }
+        },
+        {
+          "variantName": "4链 · 快速协奏・提前收枪",
+          "weights": {
+            "Crit_Rate": 143.68,
+            "Crit_Damage": 100.83,
+            "Attack": 67.79,
+            "Attack_Flat": 35.07,
+            "Basic_Attack_Damage": 47.75,
+            "Skill_Damage": 10.96,
+            "Ult_Damage": 23.58
+          }
+        },
+        {
+          "variantName": "5链 · 快速协奏・提前收枪",
+          "weights": {
+            "Crit_Rate": 145.85,
+            "Crit_Damage": 102.35,
+            "Attack": 68.82,
+            "Attack_Flat": 35.6,
+            "Basic_Attack_Damage": 46.23,
+            "Skill_Damage": 10.61,
+            "Ult_Damage": 22.83
+          }
+        },
+        {
+          "variantName": "6链 · 快速协奏・提前收枪",
+          "weights": {
+            "Crit_Rate": 163.27,
+            "Crit_Damage": 114.58,
+            "Attack": 77.04,
+            "Attack_Flat": 39.85,
+            "Basic_Attack_Damage": 89.28,
+            "Skill_Damage": 7.81,
+            "Ult_Damage": 16.81
+          }
+        },
+        {
+          "variantName": "0链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 135.28,
+            "Crit_Damage": 103.07,
+            "Attack": 65.77,
+            "Attack_Flat": 34.02,
+            "Basic_Attack_Damage": 62.31,
+            "Skill_Damage": 11.05,
+            "Ult_Damage": 14.86
+          }
+        },
+        {
+          "variantName": "1链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 140.03,
+            "Crit_Damage": 106.69,
+            "Attack": 68.08,
+            "Attack_Flat": 35.21,
+            "Basic_Attack_Damage": 67.89,
+            "Skill_Damage": 10.31,
+            "Ult_Damage": 13.86
+          }
+        },
+        {
+          "variantName": "2链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 144.22,
+            "Crit_Damage": 109.88,
+            "Attack": 70.11,
+            "Attack_Flat": 36.27,
+            "Basic_Attack_Damage": 63.56,
+            "Skill_Damage": 9.65,
+            "Ult_Damage": 12.98
+          }
+        },
+        {
+          "variantName": "3链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 152.72,
+            "Crit_Damage": 116.36,
+            "Attack": 74.25,
+            "Attack_Flat": 38.4,
+            "Basic_Attack_Damage": 66.3,
+            "Skill_Damage": 8.32,
+            "Ult_Damage": 17.89
+          }
+        },
+        {
+          "variantName": "4链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 159.45,
+            "Crit_Damage": 111.9,
+            "Attack": 75.24,
+            "Attack_Flat": 38.92,
+            "Basic_Attack_Damage": 67.18,
+            "Skill_Damage": 8.43,
+            "Ult_Damage": 18.13
+          }
+        },
+        {
+          "variantName": "5链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 161.78,
+            "Crit_Damage": 113.53,
+            "Attack": 76.33,
+            "Attack_Flat": 39.48,
+            "Basic_Attack_Damage": 64.21,
+            "Skill_Damage": 8.05,
+            "Ult_Damage": 17.33
+          }
+        },
+        {
+          "variantName": "6链 · 机枪爆发・持续",
+          "weights": {
+            "Crit_Rate": 172.74,
+            "Crit_Damage": 121.22,
+            "Attack": 81.51,
+            "Attack_Flat": 42.16,
+            "Basic_Attack_Damage": 103.76,
+            "Skill_Damage": 6.29,
+            "Ult_Damage": 13.54
+          }
+        },
+        {
+          "variantName": "0链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 132.69,
+            "Crit_Damage": 104.05,
+            "Attack": 65.21,
+            "Attack_Flat": 33.73,
+            "Basic_Attack_Damage": 61.54,
+            "Skill_Damage": 11.23,
+            "Ult_Damage": 15.1
+          }
+        },
+        {
+          "variantName": "1链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 136.85,
+            "Crit_Damage": 107.95,
+            "Attack": 67.41,
+            "Attack_Flat": 34.87,
+            "Basic_Attack_Damage": 66.81,
+            "Skill_Damage": 10.53,
+            "Ult_Damage": 14.15
+          }
+        },
+        {
+          "variantName": "2链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 141.03,
+            "Crit_Damage": 111.24,
+            "Attack": 69.47,
+            "Attack_Flat": 35.93,
+            "Basic_Attack_Damage": 62.59,
+            "Skill_Damage": 9.86,
+            "Ult_Damage": 13.26
+          }
+        },
+        {
+          "variantName": "3链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 152.72,
+            "Crit_Damage": 116.36,
+            "Attack": 74.25,
+            "Attack_Flat": 38.4,
+            "Basic_Attack_Damage": 66.3,
+            "Skill_Damage": 8.32,
+            "Ult_Damage": 17.89
+          }
+        },
+        {
+          "variantName": "4链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 159.45,
+            "Crit_Damage": 111.9,
+            "Attack": 75.24,
+            "Attack_Flat": 38.92,
+            "Basic_Attack_Damage": 67.18,
+            "Skill_Damage": 8.43,
+            "Ult_Damage": 18.13
+          }
+        },
+        {
+          "variantName": "5链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 161.78,
+            "Crit_Damage": 113.53,
+            "Attack": 76.33,
+            "Attack_Flat": 39.48,
+            "Basic_Attack_Damage": 64.21,
+            "Skill_Damage": 8.05,
+            "Ult_Damage": 17.33
+          }
+        },
+        {
+          "variantName": "6链 · 机枪爆发・首轮",
+          "weights": {
+            "Crit_Rate": 177.78,
+            "Crit_Damage": 124.76,
+            "Attack": 83.88,
+            "Attack_Flat": 43.39,
+            "Basic_Attack_Damage": 111.47,
+            "Skill_Damage": 5.48,
+            "Ult_Damage": 11.8
+          }
         }
       ]
     },
@@ -2865,23 +3237,272 @@
       "presetName": "洛瑟菈",
       "variants": [
         {
-          "variantName": "0-6链",
+          "variantName": "0链 · 声骸・持续",
           "weights": {
-            "Crit_Rate": 189.0,
-            "Crit_Damage": 189.0,
+            "Crit_Rate": 204.05,
+            "Crit_Damage": 158.82,
             "Attack": 116.0,
             "Defence": 0.0,
             "HP": 0.0,
             "Attack_Flat": 60.0,
             "Defence_Flat": 0.0,
             "HP_Flat": 0.0,
-            "ER": 62.0,
-            "Basic_Attack_Damage": 95.12,
-            "Heavy_Attack_Damage": 2.32,
-            "Skill_Damage": 4.64,
-            "Ult_Damage": 8.12
+            "ER": 0.0,
+            "Basic_Attack_Damage": 23.35,
+            "Heavy_Attack_Damage": 0.0,
+            "Skill_Damage": 21.38,
+            "Ult_Damage": 0.0
           },
           "presetIntro": "该权重由脚本自动转换，请注意鉴别。"
+        },
+        {
+          "variantName": "1链 · 声骸・持续",
+          "weights": {
+            "Crit_Rate": 5.78,
+            "Crit_Damage": 171.28,
+            "Basic_Attack_Damage": 23.29,
+            "Skill_Damage": 21.14
+          }
+        },
+        {
+          "variantName": "2链 · 声骸・持续",
+          "weights": {
+            "Crit_Rate": 5.23,
+            "Crit_Damage": 170.59,
+            "Basic_Attack_Damage": 21.07,
+            "Skill_Damage": 19.12
+          }
+        },
+        {
+          "variantName": "3链 · 声骸・持续",
+          "weights": {
+            "Crit_Rate": 3.95,
+            "Crit_Damage": 169.0,
+            "Basic_Attack_Damage": 15.92,
+            "Skill_Damage": 14.45
+          }
+        },
+        {
+          "variantName": "4链 · 声骸・持续",
+          "weights": {
+            "Crit_Rate": 3.65,
+            "Crit_Damage": 168.73,
+            "Attack": 107.04,
+            "Attack_Flat": 55.37,
+            "Basic_Attack_Damage": 15.41,
+            "Skill_Damage": 13.34
+          }
+        },
+        {
+          "variantName": "5链 · 声骸・持续",
+          "weights": {
+            "Crit_Rate": 3.25,
+            "Crit_Damage": 168.22,
+            "Attack": 107.08,
+            "Attack_Flat": 55.39,
+            "Basic_Attack_Damage": 13.72,
+            "Skill_Damage": 11.88
+          }
+        },
+        {
+          "variantName": "6链 · 声骸・持续",
+          "weights": {
+            "Crit_Rate": 0.88,
+            "Crit_Damage": 165.19,
+            "Attack": 104.52,
+            "Attack_Flat": 54.06,
+            "Basic_Attack_Damage": 3.71,
+            "Skill_Damage": 3.21
+          }
+        },
+        {
+          "variantName": "0链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 202.36,
+            "Crit_Damage": 160.98,
+            "Basic_Attack_Damage": 23.67,
+            "Skill_Damage": 21.67
+          }
+        },
+        {
+          "variantName": "1链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 5.87,
+            "Crit_Damage": 173.82,
+            "Basic_Attack_Damage": 23.63,
+            "Skill_Damage": 21.45
+          }
+        },
+        {
+          "variantName": "2链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 5.31,
+            "Crit_Damage": 173.24,
+            "Basic_Attack_Damage": 21.39,
+            "Skill_Damage": 19.42
+          }
+        },
+        {
+          "variantName": "3链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 4.0,
+            "Crit_Damage": 170.97,
+            "Basic_Attack_Damage": 16.11,
+            "Skill_Damage": 14.62
+          }
+        },
+        {
+          "variantName": "4链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 3.69,
+            "Crit_Damage": 170.62,
+            "Attack": 106.99,
+            "Attack_Flat": 55.34,
+            "Basic_Attack_Damage": 15.58,
+            "Skill_Damage": 13.49
+          }
+        },
+        {
+          "variantName": "5链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 3.29,
+            "Crit_Damage": 170.47,
+            "Attack": 107.02,
+            "Attack_Flat": 55.36,
+            "Basic_Attack_Damage": 13.91,
+            "Skill_Damage": 12.04
+          }
+        },
+        {
+          "variantName": "6链 · 声骸・首轮",
+          "weights": {
+            "Crit_Rate": 0.88,
+            "Crit_Damage": 165.78,
+            "Attack": 104.5,
+            "Attack_Flat": 54.05,
+            "Basic_Attack_Damage": 3.73,
+            "Skill_Damage": 3.22
+          }
+        },
+        {
+          "variantName": "0链 · 霜渐・持续",
+          "weights": {
+            "Crit_Rate": 193.65,
+            "Crit_Damage": 172.13,
+            "Basic_Attack_Damage": 101.72,
+            "Skill_Damage": 24.05
+          }
+        },
+        {
+          "variantName": "1-2链 · 霜渐・持续",
+          "weights": {
+            "Crit_Rate": 6.55,
+            "Crit_Damage": 186.98,
+            "Basic_Attack_Damage": 102.22,
+            "Skill_Damage": 23.96
+          }
+        },
+        {
+          "variantName": "3链 · 霜渐・持续",
+          "weights": {
+            "Crit_Rate": 5.14,
+            "Crit_Damage": 187.09,
+            "Basic_Attack_Damage": 107.39,
+            "Skill_Damage": 18.77
+          }
+        },
+        {
+          "variantName": "4链 · 霜渐・持续",
+          "weights": {
+            "Crit_Rate": 4.77,
+            "Crit_Damage": 187.12,
+            "Attack": 107.67,
+            "Attack_Flat": 55.69,
+            "Basic_Attack_Damage": 108.73,
+            "Skill_Damage": 17.43
+          }
+        },
+        {
+          "variantName": "5链 · 霜渐・持续",
+          "weights": {
+            "Crit_Rate": 4.3,
+            "Crit_Damage": 187.16,
+            "Attack": 107.64,
+            "Attack_Flat": 55.68,
+            "Basic_Attack_Damage": 110.44,
+            "Skill_Damage": 15.71
+          }
+        },
+        {
+          "variantName": "6链 · 霜渐・持续",
+          "weights": {
+            "Crit_Rate": 1.25,
+            "Crit_Damage": 187.4,
+            "Attack": 104.76,
+            "Attack_Flat": 54.18,
+            "Basic_Attack_Damage": 121.53,
+            "Skill_Damage": 4.58
+          }
+        },
+        {
+          "variantName": "0链 · 霜渐・首轮",
+          "weights": {
+            "Crit_Rate": 193.65,
+            "Crit_Damage": 172.13,
+            "Basic_Attack_Damage": 101.72,
+            "Skill_Damage": 24.05
+          }
+        },
+        {
+          "variantName": "1-2链 · 霜渐・首轮",
+          "weights": {
+            "Crit_Rate": 6.55,
+            "Crit_Damage": 186.98,
+            "Basic_Attack_Damage": 102.22,
+            "Skill_Damage": 23.96
+          }
+        },
+        {
+          "variantName": "3链 · 霜渐・首轮",
+          "weights": {
+            "Crit_Rate": 5.14,
+            "Crit_Damage": 187.09,
+            "Basic_Attack_Damage": 107.39,
+            "Skill_Damage": 18.77
+          }
+        },
+        {
+          "variantName": "4链 · 霜渐・首轮",
+          "weights": {
+            "Crit_Rate": 4.77,
+            "Crit_Damage": 187.12,
+            "Attack": 107.67,
+            "Attack_Flat": 55.69,
+            "Basic_Attack_Damage": 108.73,
+            "Skill_Damage": 17.43
+          }
+        },
+        {
+          "variantName": "5链 · 霜渐・首轮",
+          "weights": {
+            "Crit_Rate": 4.3,
+            "Crit_Damage": 187.16,
+            "Attack": 107.64,
+            "Attack_Flat": 55.68,
+            "Basic_Attack_Damage": 110.44,
+            "Skill_Damage": 15.71
+          }
+        },
+        {
+          "variantName": "6链 · 霜渐・首轮",
+          "weights": {
+            "Crit_Rate": 1.25,
+            "Crit_Damage": 187.4,
+            "Attack": 104.76,
+            "Attack_Flat": 54.18,
+            "Basic_Attack_Damage": 121.53,
+            "Skill_Damage": 4.58
+          }
         }
       ]
     },
@@ -3659,10 +4280,10 @@
       "presetName": "锁暝",
       "variants": [
         {
-          "variantName": "0-6链",
+          "variantName": "0链 · 同奏模式",
           "weights": {
-            "Crit_Rate": 189.0,
-            "Crit_Damage": 189.0,
+            "Crit_Rate": 193.65,
+            "Crit_Damage": 172.13,
             "Attack": 116.0,
             "Defence": 0.0,
             "HP": 0.0,
@@ -3670,12 +4291,296 @@
             "Defence_Flat": 0.0,
             "HP_Flat": 0.0,
             "ER": 62.0,
-            "Basic_Attack_Damage": 95.12,
-            "Heavy_Attack_Damage": 2.32,
-            "Skill_Damage": 4.64,
-            "Ult_Damage": 8.12
+            "Basic_Attack_Damage": 84.02,
+            "Heavy_Attack_Damage": 0.0,
+            "Skill_Damage": 2.5,
+            "Ult_Damage": 24.74
           },
           "presetIntro": "该权重由脚本自动转换，请注意鉴别。"
+        },
+        {
+          "variantName": "1链 · 同奏模式",
+          "weights": {
+            "Basic_Attack_Damage": 87.16,
+            "Skill_Damage": 2.26,
+            "Ult_Damage": 22.31
+          }
+        },
+        {
+          "variantName": "2链 · 同奏模式",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Basic_Attack_Damage": 87.16,
+            "Skill_Damage": 2.26,
+            "Ult_Damage": 22.31
+          }
+        },
+        {
+          "variantName": "3链 · 同奏模式",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Basic_Attack_Damage": 92.46,
+            "Skill_Damage": 1.84,
+            "Ult_Damage": 18.21
+          }
+        },
+        {
+          "variantName": "4链 · 同奏模式",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 92.46,
+            "Skill_Damage": 1.84,
+            "Ult_Damage": 18.21
+          }
+        },
+        {
+          "variantName": "5链 · 同奏模式",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 88.78,
+            "Skill_Damage": 1.77,
+            "Ult_Damage": 22.1
+          }
+        },
+        {
+          "variantName": "6链 · 同奏模式",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 92.94,
+            "Skill_Damage": 1.5,
+            "Ult_Damage": 18.72
+          }
+        },
+        {
+          "variantName": "0链 · 同奏速切・首轮",
+          "weights": {}
+        },
+        {
+          "variantName": "1链 · 同奏速切・首轮",
+          "weights": {
+            "Basic_Attack_Damage": 87.16,
+            "Skill_Damage": 2.26,
+            "Ult_Damage": 22.31
+          }
+        },
+        {
+          "variantName": "2链 · 同奏速切・首轮",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Basic_Attack_Damage": 87.16,
+            "Skill_Damage": 2.26,
+            "Ult_Damage": 22.31
+          }
+        },
+        {
+          "variantName": "3链 · 同奏速切・首轮",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Basic_Attack_Damage": 91.15,
+            "Skill_Damage": 1.94,
+            "Ult_Damage": 19.22
+          }
+        },
+        {
+          "variantName": "4链 · 同奏速切・首轮",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 91.15,
+            "Skill_Damage": 1.94,
+            "Ult_Damage": 19.22
+          }
+        },
+        {
+          "variantName": "5链 · 同奏速切・首轮",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 87.33,
+            "Skill_Damage": 1.86,
+            "Ult_Damage": 23.28
+          }
+        },
+        {
+          "variantName": "6链 · 同奏速切・首轮",
+          "weights": {
+            "Crit_Rate": 209.24,
+            "Crit_Damage": 152.17,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 91.9,
+            "Skill_Damage": 1.57,
+            "Ult_Damage": 19.57
+          }
+        },
+        {
+          "variantName": "0链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 221.05,
+            "Crit_Damage": 137.05,
+            "Basic_Attack_Damage": 100.99,
+            "Skill_Damage": 2.85,
+            "Ult_Damage": 7.99
+          }
+        },
+        {
+          "variantName": "1链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 220.46,
+            "Crit_Damage": 137.81,
+            "Basic_Attack_Damage": 101.31,
+            "Skill_Damage": 2.79,
+            "Ult_Damage": 7.82
+          }
+        },
+        {
+          "variantName": "2链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 230.69,
+            "Crit_Damage": 124.71,
+            "Basic_Attack_Damage": 101.13,
+            "Skill_Damage": 2.81,
+            "Ult_Damage": 8.0
+          }
+        },
+        {
+          "variantName": "3链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 230.92,
+            "Crit_Damage": 124.42,
+            "Basic_Attack_Damage": 104.06,
+            "Skill_Damage": 2.24,
+            "Ult_Damage": 6.5
+          }
+        },
+        {
+          "variantName": "4链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 230.92,
+            "Crit_Damage": 124.42,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 104.06,
+            "Skill_Damage": 2.24,
+            "Ult_Damage": 6.5
+          }
+        },
+        {
+          "variantName": "5链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 230.44,
+            "Crit_Damage": 125.03,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 101.78,
+            "Skill_Damage": 2.19,
+            "Ult_Damage": 8.9
+          }
+        },
+        {
+          "variantName": "6链 · 禁锁契主・持续",
+          "weights": {
+            "Crit_Rate": 257.02,
+            "Crit_Damage": 91.01,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 105.4,
+            "Skill_Damage": 1.79,
+            "Ult_Damage": 5.86
+          }
+        },
+        {
+          "variantName": "0链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 221.05,
+            "Crit_Damage": 137.05,
+            "Basic_Attack_Damage": 100.99,
+            "Skill_Damage": 2.85,
+            "Ult_Damage": 7.99
+          }
+        },
+        {
+          "variantName": "1链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 220.46,
+            "Crit_Damage": 137.81,
+            "Basic_Attack_Damage": 101.31,
+            "Skill_Damage": 2.79,
+            "Ult_Damage": 7.82
+          }
+        },
+        {
+          "variantName": "2链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 230.69,
+            "Crit_Damage": 124.71,
+            "Basic_Attack_Damage": 101.13,
+            "Skill_Damage": 2.81,
+            "Ult_Damage": 8.0
+          }
+        },
+        {
+          "variantName": "3链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 231.56,
+            "Crit_Damage": 123.61,
+            "Basic_Attack_Damage": 103.71,
+            "Skill_Damage": 2.31,
+            "Ult_Damage": 6.69
+          }
+        },
+        {
+          "variantName": "4链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 231.56,
+            "Crit_Damage": 123.61,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 103.71,
+            "Skill_Damage": 2.31,
+            "Ult_Damage": 6.69
+          }
+        },
+        {
+          "variantName": "5链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 231.05,
+            "Crit_Damage": 124.25,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 101.37,
+            "Skill_Damage": 2.26,
+            "Ult_Damage": 9.16
+          }
+        },
+        {
+          "variantName": "6链 · 禁锁契主・首轮",
+          "weights": {
+            "Crit_Rate": 257.92,
+            "Crit_Damage": 89.87,
+            "Attack": 107.41,
+            "Attack_Flat": 55.56,
+            "Basic_Attack_Damage": 105.2,
+            "Skill_Damage": 1.82,
+            "Ult_Damage": 5.97
+          }
         }
       ]
     }

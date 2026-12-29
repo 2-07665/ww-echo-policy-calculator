@@ -59,7 +59,7 @@ cargo run --release -p echo_calculator_app
 
 **评分预设来源**：
 
-- Wuwa Echo Tool：<https://github.com/2-07665/WuwaEchoTool>
+- Wuwa Echo Tool：<https://github.com/GQin404/WuwaEchoTool>
 - 漂泊者强化助手（微信小程序）：`#小程序://漂泊者强化助手/FGd22Ty9ssvPcRy`
 - XutheringWavesUID 权重快照（GPL-3.0）：<https://github.com/IceHe/okww-xwuid-echo-score>
 - XutheringWavesUID 原始权重资源：<https://cnb.cool/loping151/XutheringWavesUID-Resources>

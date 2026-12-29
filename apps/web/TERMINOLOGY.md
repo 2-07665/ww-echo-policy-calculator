@@ -1,6 +1,6 @@
 # Localization references
 
-Checked on 2026-10-19. Character names, full variant translations, preset descriptions and release dates now live in [data/catalog.json](../../data/catalog.json) and ship in the independently updatable [data pack](../../data/README.md). `i18n.js` is shared by the web UI and the desktop UI. Simplified Chinese is the default; the selected language is stored locally. Game terminology is taken from the references below. Application terms such as “joint policy”, “weighted expected cost”, and “linear scoring” describe this calculator, rather than in-game UI labels.
+Character names, full variant translations, preset descriptions and release dates now live in [data/catalog.json](../../data/catalog.json) and ship in the independently updatable [data pack](../../data/README.md). `i18n.js` is shared by the web UI and the desktop UI. Simplified Chinese is the default; the selected language is stored locally. Game terminology is taken from the references below. Application terms such as “joint policy”, “weighted expected cost”, and “linear scoring” describe this calculator, rather than in-game UI labels.
 
 | Chinese | English in this UI | Reference |
 | --- | --- | --- |
@@ -24,20 +24,14 @@ Built-in preset variants use the same stat and element names, `1-Cost` / `3-Cost
 
 Some older Wiki prose still describes pre-3.1 mechanics. Only terminology was adopted; no probabilities, resource costs, or solver rules were changed based on those pages.
 
-## Preset coverage
+## Preset terminology
 
-XutheringWavesUID and Wuwa Echo Tool weights were refreshed from the source snapshots documented below. The preset picker shows character groups for the current scoring system, with a separate variant picker. Characters are sorted by first release date, newest first; see [release sources](CHARACTER_RELEASES.md). Global search above it lists matching presets from every source; clicking a result also selects its scoring system:
+The preset picker groups variants by character and uses [release dates](CHARACTER_RELEASES.md)
+to show the newest characters first. Global search accepts Chinese and English names
+across all scoring systems. Custom presets remain separate from built-in groups.
 
-- Linear: 1 variant.
-- Wuwa Echo Tool: 284 variants across 60 character groups.
-- MC Boost Assistant: 15 variants.
-- XutheringWavesUID: 285 variants across 62 character groups (65 distinct templates after merging 4 duplicate Rover templates).
-- Fixed: no bundled named variants (default weights remain available).
-
-Total: **585 built-in variants**. Search accepts either Chinese or English character names. Custom presets are also searchable and stay separate from the built-ins.
-
-Wuwa Echo Tool mode labels follow `register.mode.*` in the upstream
-[8f292f5 dictionary](https://github.com/2-07665/WuwaEchoTool/blob/8f292f50f0df479689a57221dcc25c6b840aefcb/js/i18n-dictionaries.js).
+Wuwa Echo Tool mode labels follow `register.mode.*` in `js/i18n-dictionaries.js`
+at the revision recorded in the [weight snapshot](../../scripts/convert_weights/sources/wuwa_echo_tool.json).
 Game mechanic names use Tune Rupture / Fusion Burst from
 [Aemeath's combat description](https://wutheringwaves.fandom.com/wiki/Aemeath/Combat)
 and Tune Strain from [Denia's combat description](https://wutheringwaves.fandom.com/wiki/Denia/Combat).
@@ -45,11 +39,4 @@ Sequence and mode labels translate together, for example `0链 · 震谐模式` 
 `Sequence 0 · Tune Rupture`. See the [snapshot and conversion notes](../../scripts/convert_weights/sources/README.md)
 for model defaults and reproducible updates.
 
-
-### XutheringWavesUID snapshot (2026-11-12)
-
-- The snapshot uses commit `ce8fcc11c1c94e9360e1072e2e5594b55b4ceb56` from [XutheringWavesUID-Resources](https://cnb.cool/loping151/XutheringWavesUID-Resources).
-- Decoded source data and attribution: `scripts/convert_weights/sources/xwuid.json`. Regenerate with `python3 scripts/convert_weights/generate_qq_bot_presets.py`.
-- All 69 source templates are covered, including Lily and Lucilla's four modes. Four identical male/female Rover templates are deduplicated. Each generated variant explicitly stores all 13 weights and its raw main-stat score. Damage-type weights multiply `sub_props[技能伤害加成]` by the corresponding `skill_weight`.
-- The existing `qq_bot` scorer and saved custom-preset format remain compatible. This update imports weights, not the upstream scoring algorithm: Echo Studio still normalizes the selected main stat plus the best five substats to 50, with the solver's integer quantization. Upstream instead uses its per-cost `score_max` and truncates each contribution to two decimals; displayed scores can differ. Upstream denominators are retained as `sourceScoreMax` for reference.
-- New character translations use the [Wuwa Wiki roster](https://wuwa.wiki/en/codex/resonators). Mode terminology: [Glacio Chafe](https://wuwa.wiki/en/codex/tutorials/31004), [Song of Feathered Trace](https://wuwa.wiki/en/codex/items/50033001). Main/Sub DPS and XWUID are descriptions of author-defined templates, not in-game names.
+XutheringWavesUID mode terminology includes [Glacio Chafe](https://wuwa.wiki/en/codex/tutorials/31004), [Song of Feathered Trace](https://wuwa.wiki/en/codex/items/50033001). Main/Sub DPS and XWUID are descriptions of author-defined templates, not in-game names.

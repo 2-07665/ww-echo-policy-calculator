@@ -1,8 +1,7 @@
 # XutheringWavesUID weight snapshot
 
 `xwuid.json` contains the role templates and conditions from
-[XutheringWavesUID-Resources](https://cnb.cool/loping151/XutheringWavesUID-Resources)
-at commit `ce8fcc11c1c94e9360e1072e2e5594b55b4ceb56` (2026-11-12).
+[XutheringWavesUID-Resources](https://cnb.cool/loping151/XutheringWavesUID-Resources).
 The `source` object records the repository, commit and resource directory.
 The previous snapshot came from
 [IceHe/okww-xwuid-echo-score](https://github.com/IceHe/okww-xwuid-echo-score/blob/843cd0783af7ba2230b01f910d97de3e93d4e027/echo-score/xwuid_echo_data.py);
@@ -22,8 +21,6 @@ key `templates` by the directory name, `calc.json` by `default`, and
 `calc-<mode>.json` by its mode suffix. Include `condition.json` under
 `conditions` when present. Keep existing mode order, sort keys within each
 template, and record the new commit before regenerating and testing.
-The pinned snapshot contains 69 templates. Four identical Rover pairs are merged,
-yielding 65 distinct templates, 62 character groups and 285 cost/main-stat variants.
 
 All 13 per-unit weights are stored on every generated variant. Skill damage weights
 are `sub_props[技能伤害加成] * skill_weight[index]`. Raw main scores include both main
@@ -41,11 +38,10 @@ maximum remains available in each generated variant as `sourceScoreMax`.
 # Wuwa Echo Tool weight snapshot
 
 `wuwa_echo_tool.json` records the runtime scoring coefficients from
-[WuwaEchoTool at 8f292f5](https://github.com/2-07665/WuwaEchoTool/blob/8f292f50f0df479689a57221dcc25c6b840aefcb/js/base.js),
-refreshed on 2026-10-19. Provenance includes the commit, source-file SHA-256 and
-model defaults. Mode labels come from that checkout's `js/i18n-dictionaries.js`.
-The snapshot contains 64 source roles; four identical Rover pairs are merged,
-resulting in 60 character groups and 284 sequence/mode variants.
+[Wuwa Echo Tool](https://github.com/GQin404/WuwaEchoTool).
+The `source` object records the commit, source-file SHA-256 and model defaults.
+Mode labels come from that checkout's `js/i18n-dictionaries.js`.
+The generator merges identical Rover pairs.
 
 Refresh and verify from the repository root:
 
@@ -76,3 +72,14 @@ After refreshing source weights, regenerate the independently deployable data pa
 with `python3 scripts/build-data-pack.py --version <new-version>`. Add any new
 character/variant translations to `data/catalog.json` first. See
 [publication instructions](../../../data/README.md).
+
+# MC Boost Assistant
+
+Update [mc_boost_assistant.json](../../../crates/echo_app/presets/mc_boost_assistant.json)
+directly from the 漂泊者强化助手 WeChat mini program. In 养成 → 角色 → 网格,
+filter 演示角色 by element, open each card and tap 综合评价. Copy the numeric
+副词条 row under 声骸词条评价 for the demo's selected mode into the 默认 variant.
+Use the displayed decimals unchanged, set unlisted substats to zero and keep
+percentage and flat stats separate. Merge male and female Rover entries only
+when their weights match for that element. Rebuild and validate the
+[data pack](../../../data/README.md) after editing.

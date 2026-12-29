@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026.11.15.1",
+  "version": "2026.12.29.3",
   "characters": {
     "绯雪": {
       "en": "Hiyuki",
@@ -265,6 +265,14 @@
     "爱弥斯": {
       "en": "Aemeath",
       "release_date": "2026-02-05"
+    },
+    "安娜": {
+      "en": "Anna",
+      "release_date": "2026-12-22"
+    },
+    "露希尔": {
+      "en": "Lucielle",
+      "release_date": "2027-01-14"
     }
   },
   "variant_names": {
@@ -406,7 +414,89 @@
     "小维版 · 3C 共鸣效率": "XWUID · 3-Cost Energy Regen",
     "小维版 · 3C 攻击": "XWUID · 3-Cost ATK",
     "小维版 · 1C 攻击": "XWUID · 1-Cost ATK",
-    "4C 攻击/治疗效果加成": "4-Cost ATK/Healing Bonus"
+    "4C 攻击/治疗效果加成": "4-Cost ATK/Healing Bonus",
+    "0链 · 暗网深潜・完整循环": "Sequence 0 · Deep Dive · Full Rotation",
+    "1链 · 暗网深潜・完整循环": "Sequence 1 · Deep Dive · Full Rotation",
+    "2链 · 暗网深潜・完整循环": "Sequence 2 · Deep Dive · Full Rotation",
+    "3链 · 暗网深潜・完整循环": "Sequence 3 · Deep Dive · Full Rotation",
+    "4-5链 · 暗网深潜・完整循环": "Sequence 4-5 · Deep Dive · Full Rotation",
+    "6链 · 暗网深潜・完整循环": "Sequence 6 · Deep Dive · Full Rotation",
+    "0链 · 网络行者・速切": "Sequence 0 · Netrunner · Quick Swap",
+    "1链 · 网络行者・速切": "Sequence 1 · Netrunner · Quick Swap",
+    "2链 · 网络行者・速切": "Sequence 2 · Netrunner · Quick Swap",
+    "3链 · 网络行者・速切": "Sequence 3 · Netrunner · Quick Swap",
+    "4-5链 · 网络行者・速切": "Sequence 4-5 · Netrunner · Quick Swap",
+    "6链 · 网络行者・速切": "Sequence 6 · Netrunner · Quick Swap",
+    "0链 · 快速协奏・提前收枪": "Sequence 0 · Quick Concerto · Early Finish",
+    "1链 · 快速协奏・提前收枪": "Sequence 1 · Quick Concerto · Early Finish",
+    "2链 · 快速协奏・提前收枪": "Sequence 2 · Quick Concerto · Early Finish",
+    "3链 · 快速协奏・提前收枪": "Sequence 3 · Quick Concerto · Early Finish",
+    "4链 · 快速协奏・提前收枪": "Sequence 4 · Quick Concerto · Early Finish",
+    "5链 · 快速协奏・提前收枪": "Sequence 5 · Quick Concerto · Early Finish",
+    "6链 · 快速协奏・提前收枪": "Sequence 6 · Quick Concerto · Early Finish",
+    "0链 · 机枪爆发・持续": "Sequence 0 · Machine Gun · Sustained",
+    "1链 · 机枪爆发・持续": "Sequence 1 · Machine Gun · Sustained",
+    "2链 · 机枪爆发・持续": "Sequence 2 · Machine Gun · Sustained",
+    "3链 · 机枪爆发・持续": "Sequence 3 · Machine Gun · Sustained",
+    "4链 · 机枪爆发・持续": "Sequence 4 · Machine Gun · Sustained",
+    "5链 · 机枪爆发・持续": "Sequence 5 · Machine Gun · Sustained",
+    "6链 · 机枪爆发・持续": "Sequence 6 · Machine Gun · Sustained",
+    "0链 · 机枪爆发・首轮": "Sequence 0 · Machine Gun · Opening",
+    "1链 · 机枪爆发・首轮": "Sequence 1 · Machine Gun · Opening",
+    "2链 · 机枪爆发・首轮": "Sequence 2 · Machine Gun · Opening",
+    "3链 · 机枪爆发・首轮": "Sequence 3 · Machine Gun · Opening",
+    "4链 · 机枪爆发・首轮": "Sequence 4 · Machine Gun · Opening",
+    "5链 · 机枪爆发・首轮": "Sequence 5 · Machine Gun · Opening",
+    "6链 · 机枪爆发・首轮": "Sequence 6 · Machine Gun · Opening",
+    "0链 · 声骸・持续": "Sequence 0 · Echo · Sustained",
+    "1链 · 声骸・持续": "Sequence 1 · Echo · Sustained",
+    "2链 · 声骸・持续": "Sequence 2 · Echo · Sustained",
+    "3链 · 声骸・持续": "Sequence 3 · Echo · Sustained",
+    "4链 · 声骸・持续": "Sequence 4 · Echo · Sustained",
+    "5链 · 声骸・持续": "Sequence 5 · Echo · Sustained",
+    "6链 · 声骸・持续": "Sequence 6 · Echo · Sustained",
+    "0链 · 声骸・首轮": "Sequence 0 · Echo · Opening",
+    "1链 · 声骸・首轮": "Sequence 1 · Echo · Opening",
+    "2链 · 声骸・首轮": "Sequence 2 · Echo · Opening",
+    "3链 · 声骸・首轮": "Sequence 3 · Echo · Opening",
+    "4链 · 声骸・首轮": "Sequence 4 · Echo · Opening",
+    "5链 · 声骸・首轮": "Sequence 5 · Echo · Opening",
+    "6链 · 声骸・首轮": "Sequence 6 · Echo · Opening",
+    "0链 · 霜渐・持续": "Sequence 0 · Glacio Chafe · Sustained",
+    "1-2链 · 霜渐・持续": "Sequence 1-2 · Glacio Chafe · Sustained",
+    "3链 · 霜渐・持续": "Sequence 3 · Glacio Chafe · Sustained",
+    "4链 · 霜渐・持续": "Sequence 4 · Glacio Chafe · Sustained",
+    "5链 · 霜渐・持续": "Sequence 5 · Glacio Chafe · Sustained",
+    "6链 · 霜渐・持续": "Sequence 6 · Glacio Chafe · Sustained",
+    "0链 · 霜渐・首轮": "Sequence 0 · Glacio Chafe · Opening",
+    "1-2链 · 霜渐・首轮": "Sequence 1-2 · Glacio Chafe · Opening",
+    "3链 · 霜渐・首轮": "Sequence 3 · Glacio Chafe · Opening",
+    "4链 · 霜渐・首轮": "Sequence 4 · Glacio Chafe · Opening",
+    "5链 · 霜渐・首轮": "Sequence 5 · Glacio Chafe · Opening",
+    "6链 · 霜渐・首轮": "Sequence 6 · Glacio Chafe · Opening",
+    "4链 · 同奏模式": "Sequence 4 · Unison",
+    "5链 · 同奏模式": "Sequence 5 · Unison",
+    "0链 · 同奏速切・首轮": "Sequence 0 · Unison · Opening",
+    "1链 · 同奏速切・首轮": "Sequence 1 · Unison · Opening",
+    "2链 · 同奏速切・首轮": "Sequence 2 · Unison · Opening",
+    "3链 · 同奏速切・首轮": "Sequence 3 · Unison · Opening",
+    "4链 · 同奏速切・首轮": "Sequence 4 · Unison · Opening",
+    "5链 · 同奏速切・首轮": "Sequence 5 · Unison · Opening",
+    "6链 · 同奏速切・首轮": "Sequence 6 · Unison · Opening",
+    "0链 · 禁锁契主・持续": "Sequence 0 · Contract Master · Sustained",
+    "1链 · 禁锁契主・持续": "Sequence 1 · Contract Master · Sustained",
+    "2链 · 禁锁契主・持续": "Sequence 2 · Contract Master · Sustained",
+    "3链 · 禁锁契主・持续": "Sequence 3 · Contract Master · Sustained",
+    "4链 · 禁锁契主・持续": "Sequence 4 · Contract Master · Sustained",
+    "5链 · 禁锁契主・持续": "Sequence 5 · Contract Master · Sustained",
+    "6链 · 禁锁契主・持续": "Sequence 6 · Contract Master · Sustained",
+    "0链 · 禁锁契主・首轮": "Sequence 0 · Contract Master · Opening",
+    "1链 · 禁锁契主・首轮": "Sequence 1 · Contract Master · Opening",
+    "2链 · 禁锁契主・首轮": "Sequence 2 · Contract Master · Opening",
+    "3链 · 禁锁契主・首轮": "Sequence 3 · Contract Master · Opening",
+    "4链 · 禁锁契主・首轮": "Sequence 4 · Contract Master · Opening",
+    "5链 · 禁锁契主・首轮": "Sequence 5 · Contract Master · Opening",
+    "6链 · 禁锁契主・首轮": "Sequence 6 · Contract Master · Opening"
   },
   "descriptions": {
     "权重提取自猫眼石攻略组对01爱琳莫标准轴的拉表计算。每1%暴击、暴伤、攻击、解放，分别对应单轮9667、3623、4476、3518总伤提升。共鸣效率为手动设置。": "Source: Maoyanshi guide group’s 0+1 Aemeath–Lynae–Mornye rotation spreadsheet. Each 1% Crit. Rate, Crit. DMG, ATK, and Resonance Liberation DMG adds 9667, 3623, 4476, and 3518 damage per rotation, respectively. Energy Regen was set manually.",
@@ -1022,7 +1112,7 @@
           ]
         },
         {
-          "presetName": "雪豹",
+          "presetName": "凌阳",
           "variants": [
             {
               "variantName": "0-2链",
@@ -3484,24 +3574,167 @@
           "presetName": "露西",
           "variants": [
             {
-              "variantName": "0-6链",
+              "variantName": "0链 · 暗网深潜・完整循环",
               "weights": {
-                "Crit_Rate": 189.0,
-                "Crit_Damage": 189.0,
-                "Attack": 116.0,
+                "Crit_Rate": 112.67,
+                "Crit_Damage": 100.15,
+                "Attack": 67.49,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 60.0,
+                "Attack_Flat": 34.91,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 62.0,
-                "Basic_Attack_Damage": 95.12,
-                "Heavy_Attack_Damage": 2.32,
-                "Skill_Damage": 4.64,
-                "Ult_Damage": 8.12
+                "Basic_Attack_Damage": 2.67,
+                "Heavy_Attack_Damage": 56.6,
+                "Skill_Damage": 6.03,
+                "Ult_Damage": 0.0
               },
               "presetIntro": "该权重由脚本自动转换，请注意鉴别。",
-              "id": "50:0"
+              "id": "data:9aaefc1c437be69b8de886cc"
+            },
+            {
+              "variantName": "1链 · 暗网深潜・完整循环",
+              "weights": {
+                "Crit_Rate": 116.27,
+                "Crit_Damage": 103.36,
+                "Attack": 64.49,
+                "Attack_Flat": 33.36,
+                "Basic_Attack_Damage": 2.75,
+                "Heavy_Attack_Damage": 58.41,
+                "Skill_Damage": 6.22
+              },
+              "id": "data:e0c82d154d914ae0a92a6f1f"
+            },
+            {
+              "variantName": "2链 · 暗网深潜・完整循环",
+              "weights": {
+                "Crit_Rate": 119.14,
+                "Crit_Damage": 105.9,
+                "Attack": 66.08,
+                "Attack_Flat": 34.18,
+                "Basic_Attack_Damage": 2.24,
+                "Heavy_Attack_Damage": 62.74,
+                "Skill_Damage": 5.07
+              },
+              "id": "data:44199e949a602afad7c1ac73"
+            },
+            {
+              "variantName": "3链 · 暗网深潜・完整循环",
+              "weights": {
+                "Crit_Rate": 118.17,
+                "Crit_Damage": 85.0,
+                "Attack": 60.42,
+                "Attack_Flat": 31.25,
+                "Basic_Attack_Damage": 1.55,
+                "Heavy_Attack_Damage": 58.4,
+                "Skill_Damage": 3.49
+              },
+              "id": "data:9ae72f008f8655a2e667481c"
+            },
+            {
+              "variantName": "4-5链 · 暗网深潜・完整循环",
+              "weights": {
+                "Crit_Rate": 122.06,
+                "Crit_Damage": 87.86,
+                "Attack": 62.42,
+                "Attack_Flat": 32.29,
+                "Basic_Attack_Damage": 1.48,
+                "Heavy_Attack_Damage": 55.91,
+                "Skill_Damage": 3.35
+              },
+              "id": "data:9f329fa363defe46b5710547"
+            },
+            {
+              "variantName": "6链 · 暗网深潜・完整循环",
+              "weights": {
+                "Crit_Rate": 114.2,
+                "Crit_Damage": 81.8,
+                "Attack": 58.3,
+                "Attack_Flat": 30.16,
+                "Basic_Attack_Damage": 1.01,
+                "Heavy_Attack_Damage": 53.4,
+                "Skill_Damage": 2.28
+              },
+              "id": "data:90d1605e53ce7a3c2fc60bda"
+            },
+            {
+              "variantName": "0链 · 网络行者・速切",
+              "weights": {
+                "Crit_Rate": 61.37,
+                "Crit_Damage": 54.55,
+                "Attack": 36.76,
+                "Attack_Flat": 19.01,
+                "Basic_Attack_Damage": 4.36,
+                "Heavy_Attack_Damage": 28.41,
+                "Skill_Damage": 9.85
+              },
+              "id": "data:5f7d7dd11e538d3a5cf898ac"
+            },
+            {
+              "variantName": "1链 · 网络行者・速切",
+              "weights": {
+                "Crit_Rate": 64.64,
+                "Crit_Damage": 57.46,
+                "Attack": 35.85,
+                "Attack_Flat": 18.54,
+                "Basic_Attack_Damage": 4.59,
+                "Heavy_Attack_Damage": 29.92,
+                "Skill_Damage": 10.38
+              },
+              "id": "data:ef4b6d94a3f942bba3f0bcc3"
+            },
+            {
+              "variantName": "2链 · 网络行者・速切",
+              "weights": {
+                "Crit_Rate": 68.04,
+                "Crit_Damage": 60.48,
+                "Attack": 37.74,
+                "Attack_Flat": 19.52,
+                "Basic_Attack_Damage": 3.78,
+                "Heavy_Attack_Damage": 35.72,
+                "Skill_Damage": 8.55
+              },
+              "id": "data:19f7f655d6de144e317b1541"
+            },
+            {
+              "variantName": "3链 · 网络行者・速切",
+              "weights": {
+                "Crit_Rate": 65.4,
+                "Crit_Damage": 46.19,
+                "Attack": 33.22,
+                "Attack_Flat": 17.18,
+                "Basic_Attack_Damage": 2.44,
+                "Heavy_Attack_Damage": 35.03,
+                "Skill_Damage": 5.52
+              },
+              "id": "data:30f185b11a0052469f91851a"
+            },
+            {
+              "variantName": "4-5链 · 网络行者・速切",
+              "weights": {
+                "Crit_Rate": 69.79,
+                "Crit_Damage": 49.29,
+                "Attack": 35.45,
+                "Attack_Flat": 18.34,
+                "Basic_Attack_Damage": 2.37,
+                "Heavy_Attack_Damage": 33.98,
+                "Skill_Damage": 5.35
+              },
+              "id": "data:3ba34974e87f439ed86776ea"
+            },
+            {
+              "variantName": "6链 · 网络行者・速切",
+              "weights": {
+                "Crit_Rate": 61.19,
+                "Crit_Damage": 42.54,
+                "Attack": 30.91,
+                "Attack_Flat": 15.99,
+                "Basic_Attack_Damage": 1.57,
+                "Heavy_Attack_Damage": 31.6,
+                "Skill_Damage": 3.56
+              },
+              "id": "data:05f455e02512ab0a25cb5fcd"
             }
           ]
         },
@@ -3509,24 +3742,284 @@
           "presetName": "丽贝卡",
           "variants": [
             {
-              "variantName": "0-6链",
+              "variantName": "0链 · 快速协奏・提前收枪",
               "weights": {
-                "Crit_Rate": 189.0,
-                "Crit_Damage": 189.0,
-                "Attack": 116.0,
+                "Crit_Rate": 120.63,
+                "Crit_Damage": 91.91,
+                "Attack": 58.65,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 60.0,
+                "Attack_Flat": 30.33,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 62.0,
-                "Basic_Attack_Damage": 95.12,
-                "Heavy_Attack_Damage": 2.32,
-                "Skill_Damage": 4.64,
-                "Ult_Damage": 8.12
+                "Basic_Attack_Damage": 45.11,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 13.36,
+                "Ult_Damage": 17.96
               },
               "presetIntro": "该权重由脚本自动转换，请注意鉴别。",
-              "id": "51:0"
+              "id": "data:e01458b09dc4cfb9cbd5985a"
+            },
+            {
+              "variantName": "1链 · 快速协奏・提前收枪",
+              "weights": {
+                "Crit_Rate": 127.47,
+                "Crit_Damage": 97.12,
+                "Attack": 61.97,
+                "Attack_Flat": 32.05,
+                "Basic_Attack_Damage": 53.13,
+                "Skill_Damage": 12.28,
+                "Ult_Damage": 16.51
+              },
+              "id": "data:2fa0423883dd9e1200f733cc"
+            },
+            {
+              "variantName": "2链 · 快速协奏・提前收枪",
+              "weights": {
+                "Crit_Rate": 132.03,
+                "Crit_Damage": 100.59,
+                "Attack": 64.19,
+                "Attack_Flat": 33.2,
+                "Basic_Attack_Damage": 50.03,
+                "Skill_Damage": 11.57,
+                "Ult_Damage": 15.55
+              },
+              "id": "data:0c19a28b30a0199660d0b49d"
+            },
+            {
+              "variantName": "3链 · 快速协奏・提前收枪",
+              "weights": {
+                "Crit_Rate": 137.07,
+                "Crit_Damage": 104.44,
+                "Attack": 66.64,
+                "Attack_Flat": 34.47,
+                "Basic_Attack_Damage": 46.94,
+                "Skill_Damage": 10.77,
+                "Ult_Damage": 23.18
+              },
+              "id": "data:d4f35b2c4f2aa95cb1267c4b"
+            },
+            {
+              "variantName": "4链 · 快速协奏・提前收枪",
+              "weights": {
+                "Crit_Rate": 143.68,
+                "Crit_Damage": 100.83,
+                "Attack": 67.79,
+                "Attack_Flat": 35.07,
+                "Basic_Attack_Damage": 47.75,
+                "Skill_Damage": 10.96,
+                "Ult_Damage": 23.58
+              },
+              "id": "data:62c7c7aaf84fb513b5b0b969"
+            },
+            {
+              "variantName": "5链 · 快速协奏・提前收枪",
+              "weights": {
+                "Crit_Rate": 145.85,
+                "Crit_Damage": 102.35,
+                "Attack": 68.82,
+                "Attack_Flat": 35.6,
+                "Basic_Attack_Damage": 46.23,
+                "Skill_Damage": 10.61,
+                "Ult_Damage": 22.83
+              },
+              "id": "data:670ab49915336df9fd6e2b42"
+            },
+            {
+              "variantName": "6链 · 快速协奏・提前收枪",
+              "weights": {
+                "Crit_Rate": 163.27,
+                "Crit_Damage": 114.58,
+                "Attack": 77.04,
+                "Attack_Flat": 39.85,
+                "Basic_Attack_Damage": 89.28,
+                "Skill_Damage": 7.81,
+                "Ult_Damage": 16.81
+              },
+              "id": "data:385b26ec1f3212eff56560ec"
+            },
+            {
+              "variantName": "0链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 135.28,
+                "Crit_Damage": 103.07,
+                "Attack": 65.77,
+                "Attack_Flat": 34.02,
+                "Basic_Attack_Damage": 62.31,
+                "Skill_Damage": 11.05,
+                "Ult_Damage": 14.86
+              },
+              "id": "data:c34c3604eee5408ecb8a4f60"
+            },
+            {
+              "variantName": "1链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 140.03,
+                "Crit_Damage": 106.69,
+                "Attack": 68.08,
+                "Attack_Flat": 35.21,
+                "Basic_Attack_Damage": 67.89,
+                "Skill_Damage": 10.31,
+                "Ult_Damage": 13.86
+              },
+              "id": "data:835045227ebb7bafa1e755c1"
+            },
+            {
+              "variantName": "2链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 144.22,
+                "Crit_Damage": 109.88,
+                "Attack": 70.11,
+                "Attack_Flat": 36.27,
+                "Basic_Attack_Damage": 63.56,
+                "Skill_Damage": 9.65,
+                "Ult_Damage": 12.98
+              },
+              "id": "data:a6bd63b95d2c166931e94ecb"
+            },
+            {
+              "variantName": "3链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 152.72,
+                "Crit_Damage": 116.36,
+                "Attack": 74.25,
+                "Attack_Flat": 38.4,
+                "Basic_Attack_Damage": 66.3,
+                "Skill_Damage": 8.32,
+                "Ult_Damage": 17.89
+              },
+              "id": "data:d2fb5dd1c85883f23beceb3c"
+            },
+            {
+              "variantName": "4链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 159.45,
+                "Crit_Damage": 111.9,
+                "Attack": 75.24,
+                "Attack_Flat": 38.92,
+                "Basic_Attack_Damage": 67.18,
+                "Skill_Damage": 8.43,
+                "Ult_Damage": 18.13
+              },
+              "id": "data:b45697d1abb8af88eddde7db"
+            },
+            {
+              "variantName": "5链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 161.78,
+                "Crit_Damage": 113.53,
+                "Attack": 76.33,
+                "Attack_Flat": 39.48,
+                "Basic_Attack_Damage": 64.21,
+                "Skill_Damage": 8.05,
+                "Ult_Damage": 17.33
+              },
+              "id": "data:5694198e6673a24e86d6679a"
+            },
+            {
+              "variantName": "6链 · 机枪爆发・持续",
+              "weights": {
+                "Crit_Rate": 172.74,
+                "Crit_Damage": 121.22,
+                "Attack": 81.51,
+                "Attack_Flat": 42.16,
+                "Basic_Attack_Damage": 103.76,
+                "Skill_Damage": 6.29,
+                "Ult_Damage": 13.54
+              },
+              "id": "data:731b4eee6059c8dbee97030b"
+            },
+            {
+              "variantName": "0链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 132.69,
+                "Crit_Damage": 104.05,
+                "Attack": 65.21,
+                "Attack_Flat": 33.73,
+                "Basic_Attack_Damage": 61.54,
+                "Skill_Damage": 11.23,
+                "Ult_Damage": 15.1
+              },
+              "id": "data:de0fa3fc4a4270dedc320202"
+            },
+            {
+              "variantName": "1链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 136.85,
+                "Crit_Damage": 107.95,
+                "Attack": 67.41,
+                "Attack_Flat": 34.87,
+                "Basic_Attack_Damage": 66.81,
+                "Skill_Damage": 10.53,
+                "Ult_Damage": 14.15
+              },
+              "id": "data:af6cd4726227a33c1931af3f"
+            },
+            {
+              "variantName": "2链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 141.03,
+                "Crit_Damage": 111.24,
+                "Attack": 69.47,
+                "Attack_Flat": 35.93,
+                "Basic_Attack_Damage": 62.59,
+                "Skill_Damage": 9.86,
+                "Ult_Damage": 13.26
+              },
+              "id": "data:dcbf776df27c7ca0d3867cf8"
+            },
+            {
+              "variantName": "3链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 152.72,
+                "Crit_Damage": 116.36,
+                "Attack": 74.25,
+                "Attack_Flat": 38.4,
+                "Basic_Attack_Damage": 66.3,
+                "Skill_Damage": 8.32,
+                "Ult_Damage": 17.89
+              },
+              "id": "data:fda831efb5d771a2db3bfb6f"
+            },
+            {
+              "variantName": "4链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 159.45,
+                "Crit_Damage": 111.9,
+                "Attack": 75.24,
+                "Attack_Flat": 38.92,
+                "Basic_Attack_Damage": 67.18,
+                "Skill_Damage": 8.43,
+                "Ult_Damage": 18.13
+              },
+              "id": "data:ea07f9a041f83d11fc741cbe"
+            },
+            {
+              "variantName": "5链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 161.78,
+                "Crit_Damage": 113.53,
+                "Attack": 76.33,
+                "Attack_Flat": 39.48,
+                "Basic_Attack_Damage": 64.21,
+                "Skill_Damage": 8.05,
+                "Ult_Damage": 17.33
+              },
+              "id": "data:fe2a03e9f9fde53f0ca53a17"
+            },
+            {
+              "variantName": "6链 · 机枪爆发・首轮",
+              "weights": {
+                "Crit_Rate": 177.78,
+                "Crit_Damage": 124.76,
+                "Attack": 83.88,
+                "Attack_Flat": 43.39,
+                "Basic_Attack_Damage": 111.47,
+                "Skill_Damage": 5.48,
+                "Ult_Damage": 11.8
+              },
+              "id": "data:037a3a33527c1420771ba3bc"
             }
           ]
         },
@@ -3534,24 +4027,298 @@
           "presetName": "洛瑟菈",
           "variants": [
             {
-              "variantName": "0-6链",
+              "variantName": "0链 · 声骸・持续",
               "weights": {
-                "Crit_Rate": 189.0,
-                "Crit_Damage": 189.0,
+                "Crit_Rate": 204.05,
+                "Crit_Damage": 158.82,
                 "Attack": 116.0,
                 "Defence": 0.0,
                 "HP": 0.0,
                 "Attack_Flat": 60.0,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
-                "ER": 62.0,
-                "Basic_Attack_Damage": 95.12,
-                "Heavy_Attack_Damage": 2.32,
-                "Skill_Damage": 4.64,
-                "Ult_Damage": 8.12
+                "ER": 0.0,
+                "Basic_Attack_Damage": 23.35,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 21.38,
+                "Ult_Damage": 0.0
               },
               "presetIntro": "该权重由脚本自动转换，请注意鉴别。",
-              "id": "52:0"
+              "id": "data:de2dc50d107efb6afda811af"
+            },
+            {
+              "variantName": "1链 · 声骸・持续",
+              "weights": {
+                "Crit_Rate": 5.78,
+                "Crit_Damage": 171.28,
+                "Basic_Attack_Damage": 23.29,
+                "Skill_Damage": 21.14
+              },
+              "id": "data:d3b88a50057b06693721a789"
+            },
+            {
+              "variantName": "2链 · 声骸・持续",
+              "weights": {
+                "Crit_Rate": 5.23,
+                "Crit_Damage": 170.59,
+                "Basic_Attack_Damage": 21.07,
+                "Skill_Damage": 19.12
+              },
+              "id": "data:4ed1d56a4449e612a2e2151b"
+            },
+            {
+              "variantName": "3链 · 声骸・持续",
+              "weights": {
+                "Crit_Rate": 3.95,
+                "Crit_Damage": 169.0,
+                "Basic_Attack_Damage": 15.92,
+                "Skill_Damage": 14.45
+              },
+              "id": "data:fe01b7c5615ad206c9997fcc"
+            },
+            {
+              "variantName": "4链 · 声骸・持续",
+              "weights": {
+                "Crit_Rate": 3.65,
+                "Crit_Damage": 168.73,
+                "Attack": 107.04,
+                "Attack_Flat": 55.37,
+                "Basic_Attack_Damage": 15.41,
+                "Skill_Damage": 13.34
+              },
+              "id": "data:975047cbd1346f4132b8bc78"
+            },
+            {
+              "variantName": "5链 · 声骸・持续",
+              "weights": {
+                "Crit_Rate": 3.25,
+                "Crit_Damage": 168.22,
+                "Attack": 107.08,
+                "Attack_Flat": 55.39,
+                "Basic_Attack_Damage": 13.72,
+                "Skill_Damage": 11.88
+              },
+              "id": "data:fdd6916da3a58af094c1c82c"
+            },
+            {
+              "variantName": "6链 · 声骸・持续",
+              "weights": {
+                "Crit_Rate": 0.88,
+                "Crit_Damage": 165.19,
+                "Attack": 104.52,
+                "Attack_Flat": 54.06,
+                "Basic_Attack_Damage": 3.71,
+                "Skill_Damage": 3.21
+              },
+              "id": "data:02354a44a8c7cfc90a3c9eac"
+            },
+            {
+              "variantName": "0链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 202.36,
+                "Crit_Damage": 160.98,
+                "Basic_Attack_Damage": 23.67,
+                "Skill_Damage": 21.67
+              },
+              "id": "data:708c15169669b2096375df5c"
+            },
+            {
+              "variantName": "1链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 5.87,
+                "Crit_Damage": 173.82,
+                "Basic_Attack_Damage": 23.63,
+                "Skill_Damage": 21.45
+              },
+              "id": "data:9d64c330e82d57a2f8a5a9b2"
+            },
+            {
+              "variantName": "2链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 5.31,
+                "Crit_Damage": 173.24,
+                "Basic_Attack_Damage": 21.39,
+                "Skill_Damage": 19.42
+              },
+              "id": "data:1a5623ce25024d32322c78b9"
+            },
+            {
+              "variantName": "3链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 4.0,
+                "Crit_Damage": 170.97,
+                "Basic_Attack_Damage": 16.11,
+                "Skill_Damage": 14.62
+              },
+              "id": "data:a654cb5c95ddb472850c082b"
+            },
+            {
+              "variantName": "4链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 3.69,
+                "Crit_Damage": 170.62,
+                "Attack": 106.99,
+                "Attack_Flat": 55.34,
+                "Basic_Attack_Damage": 15.58,
+                "Skill_Damage": 13.49
+              },
+              "id": "data:489e4032337f65a120e6ef92"
+            },
+            {
+              "variantName": "5链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 3.29,
+                "Crit_Damage": 170.47,
+                "Attack": 107.02,
+                "Attack_Flat": 55.36,
+                "Basic_Attack_Damage": 13.91,
+                "Skill_Damage": 12.04
+              },
+              "id": "data:eacb2e03e050284248b6d45c"
+            },
+            {
+              "variantName": "6链 · 声骸・首轮",
+              "weights": {
+                "Crit_Rate": 0.88,
+                "Crit_Damage": 165.78,
+                "Attack": 104.5,
+                "Attack_Flat": 54.05,
+                "Basic_Attack_Damage": 3.73,
+                "Skill_Damage": 3.22
+              },
+              "id": "data:bb0e90f4f3e15f275b9e87af"
+            },
+            {
+              "variantName": "0链 · 霜渐・持续",
+              "weights": {
+                "Crit_Rate": 193.65,
+                "Crit_Damage": 172.13,
+                "Basic_Attack_Damage": 101.72,
+                "Skill_Damage": 24.05
+              },
+              "id": "data:db4302d31c6e68f076979e7d"
+            },
+            {
+              "variantName": "1-2链 · 霜渐・持续",
+              "weights": {
+                "Crit_Rate": 6.55,
+                "Crit_Damage": 186.98,
+                "Basic_Attack_Damage": 102.22,
+                "Skill_Damage": 23.96
+              },
+              "id": "data:5d0e8553cf2bdd4419178048"
+            },
+            {
+              "variantName": "3链 · 霜渐・持续",
+              "weights": {
+                "Crit_Rate": 5.14,
+                "Crit_Damage": 187.09,
+                "Basic_Attack_Damage": 107.39,
+                "Skill_Damage": 18.77
+              },
+              "id": "data:41fde60c32019bc8dcd5dcb1"
+            },
+            {
+              "variantName": "4链 · 霜渐・持续",
+              "weights": {
+                "Crit_Rate": 4.77,
+                "Crit_Damage": 187.12,
+                "Attack": 107.67,
+                "Attack_Flat": 55.69,
+                "Basic_Attack_Damage": 108.73,
+                "Skill_Damage": 17.43
+              },
+              "id": "data:fc81c42445d4b98eb0de0114"
+            },
+            {
+              "variantName": "5链 · 霜渐・持续",
+              "weights": {
+                "Crit_Rate": 4.3,
+                "Crit_Damage": 187.16,
+                "Attack": 107.64,
+                "Attack_Flat": 55.68,
+                "Basic_Attack_Damage": 110.44,
+                "Skill_Damage": 15.71
+              },
+              "id": "data:7ac8fb7a043c9b7d9aa771e9"
+            },
+            {
+              "variantName": "6链 · 霜渐・持续",
+              "weights": {
+                "Crit_Rate": 1.25,
+                "Crit_Damage": 187.4,
+                "Attack": 104.76,
+                "Attack_Flat": 54.18,
+                "Basic_Attack_Damage": 121.53,
+                "Skill_Damage": 4.58
+              },
+              "id": "data:728a6251c463569be97457ca"
+            },
+            {
+              "variantName": "0链 · 霜渐・首轮",
+              "weights": {
+                "Crit_Rate": 193.65,
+                "Crit_Damage": 172.13,
+                "Basic_Attack_Damage": 101.72,
+                "Skill_Damage": 24.05
+              },
+              "id": "data:f700ad7e6248f423521bca59"
+            },
+            {
+              "variantName": "1-2链 · 霜渐・首轮",
+              "weights": {
+                "Crit_Rate": 6.55,
+                "Crit_Damage": 186.98,
+                "Basic_Attack_Damage": 102.22,
+                "Skill_Damage": 23.96
+              },
+              "id": "data:d58a191fd51b6296fec7be0b"
+            },
+            {
+              "variantName": "3链 · 霜渐・首轮",
+              "weights": {
+                "Crit_Rate": 5.14,
+                "Crit_Damage": 187.09,
+                "Basic_Attack_Damage": 107.39,
+                "Skill_Damage": 18.77
+              },
+              "id": "data:5b9a2f88b34dcb56e3dd4391"
+            },
+            {
+              "variantName": "4链 · 霜渐・首轮",
+              "weights": {
+                "Crit_Rate": 4.77,
+                "Crit_Damage": 187.12,
+                "Attack": 107.67,
+                "Attack_Flat": 55.69,
+                "Basic_Attack_Damage": 108.73,
+                "Skill_Damage": 17.43
+              },
+              "id": "data:5f00bc03131925d6eca737e4"
+            },
+            {
+              "variantName": "5链 · 霜渐・首轮",
+              "weights": {
+                "Crit_Rate": 4.3,
+                "Crit_Damage": 187.16,
+                "Attack": 107.64,
+                "Attack_Flat": 55.68,
+                "Basic_Attack_Damage": 110.44,
+                "Skill_Damage": 15.71
+              },
+              "id": "data:ab67bd9e3ae3e4a38178619a"
+            },
+            {
+              "variantName": "6链 · 霜渐・首轮",
+              "weights": {
+                "Crit_Rate": 1.25,
+                "Crit_Damage": 187.4,
+                "Attack": 104.76,
+                "Attack_Flat": 54.18,
+                "Basic_Attack_Damage": 121.53,
+                "Skill_Damage": 4.58
+              },
+              "id": "data:7154e3465117a71aeb7123a5"
             }
           ]
         },
@@ -4389,10 +5156,10 @@
           "presetName": "锁暝",
           "variants": [
             {
-              "variantName": "0-6链",
+              "variantName": "0链 · 同奏模式",
               "weights": {
-                "Crit_Rate": 189.0,
-                "Crit_Damage": 189.0,
+                "Crit_Rate": 193.65,
+                "Crit_Damage": 172.13,
                 "Attack": 116.0,
                 "Defence": 0.0,
                 "HP": 0.0,
@@ -4400,13 +5167,324 @@
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 62.0,
-                "Basic_Attack_Damage": 95.12,
-                "Heavy_Attack_Damage": 2.32,
-                "Skill_Damage": 4.64,
-                "Ult_Damage": 8.12
+                "Basic_Attack_Damage": 84.02,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 2.5,
+                "Ult_Damage": 24.74
               },
               "presetIntro": "该权重由脚本自动转换，请注意鉴别。",
-              "id": "59:0"
+              "id": "data:28cd172176ae28286559efec"
+            },
+            {
+              "variantName": "1链 · 同奏模式",
+              "weights": {
+                "Basic_Attack_Damage": 87.16,
+                "Skill_Damage": 2.26,
+                "Ult_Damage": 22.31
+              },
+              "id": "data:13071be0732e222086a1929e"
+            },
+            {
+              "variantName": "2链 · 同奏模式",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Basic_Attack_Damage": 87.16,
+                "Skill_Damage": 2.26,
+                "Ult_Damage": 22.31
+              },
+              "id": "data:cb2d5afb6519f7a5ba86df1a"
+            },
+            {
+              "variantName": "3链 · 同奏模式",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Basic_Attack_Damage": 92.46,
+                "Skill_Damage": 1.84,
+                "Ult_Damage": 18.21
+              },
+              "id": "data:d6700a7834540716691822b1"
+            },
+            {
+              "variantName": "4链 · 同奏模式",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 92.46,
+                "Skill_Damage": 1.84,
+                "Ult_Damage": 18.21
+              },
+              "id": "data:53cfadef78e1004713036c4c"
+            },
+            {
+              "variantName": "5链 · 同奏模式",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 88.78,
+                "Skill_Damage": 1.77,
+                "Ult_Damage": 22.1
+              },
+              "id": "data:f4bd9964e9689c129f46102e"
+            },
+            {
+              "variantName": "6链 · 同奏模式",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 92.94,
+                "Skill_Damage": 1.5,
+                "Ult_Damage": 18.72
+              },
+              "id": "data:2adc8f8b5d740833a6c563fd"
+            },
+            {
+              "variantName": "0链 · 同奏速切・首轮",
+              "weights": {},
+              "id": "data:3a33be84b3d81e1786896d51"
+            },
+            {
+              "variantName": "1链 · 同奏速切・首轮",
+              "weights": {
+                "Basic_Attack_Damage": 87.16,
+                "Skill_Damage": 2.26,
+                "Ult_Damage": 22.31
+              },
+              "id": "data:b180c2aedc7651005634780b"
+            },
+            {
+              "variantName": "2链 · 同奏速切・首轮",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Basic_Attack_Damage": 87.16,
+                "Skill_Damage": 2.26,
+                "Ult_Damage": 22.31
+              },
+              "id": "data:4397dced94c6fd3a563e337f"
+            },
+            {
+              "variantName": "3链 · 同奏速切・首轮",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Basic_Attack_Damage": 91.15,
+                "Skill_Damage": 1.94,
+                "Ult_Damage": 19.22
+              },
+              "id": "data:627830e2c2262adac2da7600"
+            },
+            {
+              "variantName": "4链 · 同奏速切・首轮",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 91.15,
+                "Skill_Damage": 1.94,
+                "Ult_Damage": 19.22
+              },
+              "id": "data:9766a5f6327ef885b8023bb4"
+            },
+            {
+              "variantName": "5链 · 同奏速切・首轮",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 87.33,
+                "Skill_Damage": 1.86,
+                "Ult_Damage": 23.28
+              },
+              "id": "data:da628973ee5bafb3f2c93b27"
+            },
+            {
+              "variantName": "6链 · 同奏速切・首轮",
+              "weights": {
+                "Crit_Rate": 209.24,
+                "Crit_Damage": 152.17,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 91.9,
+                "Skill_Damage": 1.57,
+                "Ult_Damage": 19.57
+              },
+              "id": "data:1a1109a75c1ab91fdd9e7d7c"
+            },
+            {
+              "variantName": "0链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 221.05,
+                "Crit_Damage": 137.05,
+                "Basic_Attack_Damage": 100.99,
+                "Skill_Damage": 2.85,
+                "Ult_Damage": 7.99
+              },
+              "id": "data:ac213834283cff428ab6acce"
+            },
+            {
+              "variantName": "1链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 220.46,
+                "Crit_Damage": 137.81,
+                "Basic_Attack_Damage": 101.31,
+                "Skill_Damage": 2.79,
+                "Ult_Damage": 7.82
+              },
+              "id": "data:2eb02f1fba6fb17645a54a01"
+            },
+            {
+              "variantName": "2链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 230.69,
+                "Crit_Damage": 124.71,
+                "Basic_Attack_Damage": 101.13,
+                "Skill_Damage": 2.81,
+                "Ult_Damage": 8.0
+              },
+              "id": "data:25c4ea0646977dcf6404848c"
+            },
+            {
+              "variantName": "3链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 230.92,
+                "Crit_Damage": 124.42,
+                "Basic_Attack_Damage": 104.06,
+                "Skill_Damage": 2.24,
+                "Ult_Damage": 6.5
+              },
+              "id": "data:abb8abc3a95156e6a0d2554d"
+            },
+            {
+              "variantName": "4链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 230.92,
+                "Crit_Damage": 124.42,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 104.06,
+                "Skill_Damage": 2.24,
+                "Ult_Damage": 6.5
+              },
+              "id": "data:fe7fc96b2689c23ab315e7e2"
+            },
+            {
+              "variantName": "5链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 230.44,
+                "Crit_Damage": 125.03,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 101.78,
+                "Skill_Damage": 2.19,
+                "Ult_Damage": 8.9
+              },
+              "id": "data:82f66b7d38d16b73c0ef0e17"
+            },
+            {
+              "variantName": "6链 · 禁锁契主・持续",
+              "weights": {
+                "Crit_Rate": 257.02,
+                "Crit_Damage": 91.01,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 105.4,
+                "Skill_Damage": 1.79,
+                "Ult_Damage": 5.86
+              },
+              "id": "data:6fcc0fa946c510dc6ab110eb"
+            },
+            {
+              "variantName": "0链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 221.05,
+                "Crit_Damage": 137.05,
+                "Basic_Attack_Damage": 100.99,
+                "Skill_Damage": 2.85,
+                "Ult_Damage": 7.99
+              },
+              "id": "data:a45379f9890207a15f683840"
+            },
+            {
+              "variantName": "1链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 220.46,
+                "Crit_Damage": 137.81,
+                "Basic_Attack_Damage": 101.31,
+                "Skill_Damage": 2.79,
+                "Ult_Damage": 7.82
+              },
+              "id": "data:a1078544966aae40fa6e0121"
+            },
+            {
+              "variantName": "2链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 230.69,
+                "Crit_Damage": 124.71,
+                "Basic_Attack_Damage": 101.13,
+                "Skill_Damage": 2.81,
+                "Ult_Damage": 8.0
+              },
+              "id": "data:b677eae8eea30f98a39aad74"
+            },
+            {
+              "variantName": "3链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 231.56,
+                "Crit_Damage": 123.61,
+                "Basic_Attack_Damage": 103.71,
+                "Skill_Damage": 2.31,
+                "Ult_Damage": 6.69
+              },
+              "id": "data:483c63c8c14b7d434b691b3d"
+            },
+            {
+              "variantName": "4链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 231.56,
+                "Crit_Damage": 123.61,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 103.71,
+                "Skill_Damage": 2.31,
+                "Ult_Damage": 6.69
+              },
+              "id": "data:dd71802ebb10943748d7ee6c"
+            },
+            {
+              "variantName": "5链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 231.05,
+                "Crit_Damage": 124.25,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 101.37,
+                "Skill_Damage": 2.26,
+                "Ult_Damage": 9.16
+              },
+              "id": "data:309587c712743633ab93f429"
+            },
+            {
+              "variantName": "6链 · 禁锁契主・首轮",
+              "weights": {
+                "Crit_Rate": 257.92,
+                "Crit_Damage": 89.87,
+                "Attack": 107.41,
+                "Attack_Flat": 55.56,
+                "Basic_Attack_Damage": 105.2,
+                "Skill_Damage": 1.82,
+                "Ult_Damage": 5.97
+              },
+              "id": "data:6ceff2ae6bf171254b240415"
             }
           ]
         }
@@ -4516,19 +5594,19 @@
             {
               "variantName": "默认",
               "weights": {
-                "Crit_Rate": 0.9,
-                "Crit_Damage": 1.0,
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
                 "Attack": 0.75,
                 "Defence": 0.0,
                 "HP": 0.0,
-                "Attack_Flat": 0.41,
+                "Attack_Flat": 0.37,
                 "Defence_Flat": 0.0,
                 "HP_Flat": 0.0,
                 "ER": 0.25,
                 "Basic_Attack_Damage": 0.0,
                 "Heavy_Attack_Damage": 0.0,
-                "Skill_Damage": 0.14,
-                "Ult_Damage": 0.55
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.46
               },
               "id": "4:0"
             }
@@ -4623,7 +5701,7 @@
                 "ER": 0.25,
                 "Basic_Attack_Damage": 0.18,
                 "Heavy_Attack_Damage": 0.26,
-                "Skill_Damage": 0.6,
+                "Skill_Damage": 0.0,
                 "Ult_Damage": 0.35
               },
               "id": "8:0"
@@ -4773,13 +5851,1165 @@
               "id": "14:0"
             }
           ]
+        },
+        {
+          "presetName": "露希尔",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.25,
+                "Crit_Damage": 0.25,
+                "Attack": 0.3,
+                "Defence": 0.15,
+                "HP": 1.0,
+                "Attack_Flat": 0.15,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.45,
+                "ER": 0.7,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:ce6c0d32d0c000da567352d5"
+            }
+          ]
+        },
+        {
+          "presetName": "安娜",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.29,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:8aadb734ddf64eecb147f65d"
+            }
+          ]
+        },
+        {
+          "presetName": "莉莉",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.25,
+                "Crit_Damage": 0.25,
+                "Attack": 0.0,
+                "Defence": 0.2,
+                "HP": 0.75,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.35,
+                "ER": 1.0,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:9dd1195e7a5538e9f1dd8236"
+            }
+          ]
+        },
+        {
+          "presetName": "锁暝",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.37,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.3,
+                "Basic_Attack_Damage": 0.67,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:9f91b239b17c57546b0e12c9"
+            }
+          ]
+        },
+        {
+          "presetName": "心",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.35,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.7,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:524a3deb8da628c8bb2aefff"
+            }
+          ]
+        },
+        {
+          "presetName": "景燃",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.35,
+                "Defence": 0.0,
+                "HP": 0.75,
+                "Attack_Flat": 0.28,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.24,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.35,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:298f514c54b7d160b925b707"
+            }
+          ]
+        },
+        {
+          "presetName": "清宵",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.23,
+                "Heavy_Attack_Damage": 0.2,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.15
+              },
+              "id": "data:e9c42171e02fdf4ff90f354d"
+            }
+          ]
+        },
+        {
+          "presetName": "穗穗",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.35,
+                "Crit_Damage": 0.3,
+                "Attack": 0.18,
+                "Defence": 0.16,
+                "HP": 1.0,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.4,
+                "ER": 0.9,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.22,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:c970373c7f14b049374cae94"
+            }
+          ]
+        },
+        {
+          "presetName": "秧秧·玄翎",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.36,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.64,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:9215fd38fb9f2974a8b9f6f1"
+            }
+          ]
+        },
+        {
+          "presetName": "洛瑟菈",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.0,
+                "Basic_Attack_Damage": 0.3,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:7f5ae04b6001e1863bca3747"
+            }
+          ]
+        },
+        {
+          "presetName": "露西",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.36,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.58,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:b0ced42740064f1f14ccd51e"
+            }
+          ]
+        },
+        {
+          "presetName": "达妮娅",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.42,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.51
+              },
+              "id": "data:25380807c3086a081b8c8414"
+            }
+          ]
+        },
+        {
+          "presetName": "绯雪",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.6,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.29,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.75
+              },
+              "id": "data:a788235794d26b6317149868"
+            }
+          ]
+        },
+        {
+          "presetName": "西格莉卡",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.38,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.45,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:e8d6dd7aabd72bcd54e51540"
+            }
+          ]
+        },
+        {
+          "presetName": "陆·赫斯",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.37,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.55,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:70da9021af1c978c88c42091"
+            }
+          ]
+        },
+        {
+          "presetName": "折枝",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.42,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.6,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.18,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:ea998689b41c6137cf70bf38"
+            }
+          ]
+        },
+        {
+          "presetName": "凌阳",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.36,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.68,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.3,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:89042328a8c9b53127b13507"
+            }
+          ]
+        },
+        {
+          "presetName": "散华",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.42,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.28,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.35,
+                "Skill_Damage": 0.4,
+                "Ult_Damage": 0.25
+              },
+              "id": "data:540232e6076f0718f7db9238"
+            }
+          ]
+        },
+        {
+          "presetName": "白芷",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.0,
+                "Attack": 0.23,
+                "Defence": 0.3,
+                "HP": 1.0,
+                "Attack_Flat": 0.11,
+                "Defence_Flat": 0.15,
+                "HP_Flat": 0.35,
+                "ER": 0.55,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.3,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:dc2878f2d8256c4a66afccb0"
+            }
+          ]
+        },
+        {
+          "presetName": "釉瑚",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.43,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.35,
+                "Basic_Attack_Damage": 0.14,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.3,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:16eff799c382edba11f7d3a7"
+            }
+          ]
+        },
+        {
+          "presetName": "露帕",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.12,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.2,
+                "Ult_Damage": 0.5
+              },
+              "id": "data:0d3d444752b832941eafaae7"
+            }
+          ]
+        },
+        {
+          "presetName": "布兰特",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.55,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.35,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.75,
+                "Basic_Attack_Damage": 0.65,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.26
+              },
+              "id": "data:541f7f0a20a202b73eb49fde"
+            }
+          ]
+        },
+        {
+          "presetName": "安可",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.72,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.26,
+                "Ult_Damage": 0.12
+              },
+              "id": "data:d7f1d717d404ac41e31db45f"
+            }
+          ]
+        },
+        {
+          "presetName": "炽霞",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.45,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.16,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.49,
+                "Ult_Damage": 0.27
+              },
+              "id": "data:2e57324650686f802721c4ca"
+            }
+          ]
+        },
+        {
+          "presetName": "莫特斐",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.43,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.29,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.15,
+                "Ult_Damage": 0.5
+              },
+              "id": "data:b5e7c85218d02e9270319c9f"
+            }
+          ]
+        },
+        {
+          "presetName": "相里要",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.37,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.15,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.15,
+                "Ult_Damage": 0.59
+              },
+              "id": "data:4490e0869e8dae6bd2c94ed9"
+            }
+          ]
+        },
+        {
+          "presetName": "吟霖",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.72,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.41,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.72,
+                "Ult_Damage": 0.15
+              },
+              "id": "data:40d2a51b5c100489f8c5ed87"
+            }
+          ]
+        },
+        {
+          "presetName": "卡卡罗",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.43,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.21,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.18,
+                "Ult_Damage": 0.48
+              },
+              "id": "data:609c97be7f1ff86a6083ce70"
+            }
+          ]
+        },
+        {
+          "presetName": "卜灵",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.3,
+                "Crit_Damage": 0.25,
+                "Attack": 0.9,
+                "Defence": 0.25,
+                "HP": 0.25,
+                "Attack_Flat": 0.75,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 1.0,
+                "Basic_Attack_Damage": 0.15,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.3
+              },
+              "id": "data:e94fad7e963d5a816273ab07"
+            }
+          ]
+        },
+        {
+          "presetName": "渊武",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.2,
+                "Defence": 0.7,
+                "HP": 0.0,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.25,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.54,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.22
+              },
+              "id": "data:c7044e5705d711556ebc3597"
+            }
+          ]
+        },
+        {
+          "presetName": "灯灯",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.48,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.58,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.23
+              },
+              "id": "data:4fff0e35d0fcb81fe365dea8"
+            }
+          ]
+        },
+        {
+          "presetName": "雷主",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.38,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.11,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.32,
+                "Ult_Damage": 0.16
+              },
+              "id": "data:84dbfabde27076d491751dbe"
+            }
+          ]
+        },
+        {
+          "presetName": "仇远",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.46,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:9425e9c7cf6fb5deae6d569c"
+            }
+          ]
+        },
+        {
+          "presetName": "忌炎",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.35,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.2,
+                "Heavy_Attack_Damage": 0.7,
+                "Skill_Damage": 0.2,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:bbec70a9a6f6a0758e232cb4"
+            }
+          ]
+        },
+        {
+          "presetName": "鉴心",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.54,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.12,
+                "Heavy_Attack_Damage": 0.44,
+                "Skill_Damage": 0.3,
+                "Ult_Damage": 0.25
+              },
+              "id": "data:3f6ed967a17e7e9388c53787"
+            }
+          ]
+        },
+        {
+          "presetName": "秧秧",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.35,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.3,
+                "Basic_Attack_Damage": 0.15,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.2,
+                "Ult_Damage": 0.35
+              },
+              "id": "data:56e563ca841c3e6c3c350e93"
+            }
+          ]
+        },
+        {
+          "presetName": "秋水",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.36,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.4,
+                "Basic_Attack_Damage": 0.3,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.25,
+                "Ult_Damage": 0.3
+              },
+              "id": "data:414132f468250e3a341e6a8f"
+            }
+          ]
+        },
+        {
+          "presetName": "风主",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.36,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.12,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.4,
+                "Ult_Damage": 0.11
+              },
+              "id": "data:43c785b9c8b70553d2a41bd8"
+            }
+          ]
+        },
+        {
+          "presetName": "赞妮",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.95,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.36,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.15,
+                "Heavy_Attack_Damage": 0.66,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.21
+              },
+              "id": "data:f4d293df292ecf62210130a5"
+            }
+          ]
+        },
+        {
+          "presetName": "菲比",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.7,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.35,
+                "Heavy_Attack_Damage": 0.53,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.3
+              },
+              "id": "data:73cbe5b4a7ddfe9bd08c7fc7"
+            }
+          ]
+        },
+        {
+          "presetName": "维里奈",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.0,
+                "Attack": 1.0,
+                "Defence": 0.3,
+                "HP": 0.3,
+                "Attack_Flat": 0.55,
+                "Defence_Flat": 0.15,
+                "HP_Flat": 0.15,
+                "ER": 0.9,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:02d0bb2768da136c0f2b3383"
+            }
+          ]
+        },
+        {
+          "presetName": "光主",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.38,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.15,
+                "Heavy_Attack_Damage": 0.2,
+                "Skill_Damage": 0.35,
+                "Ult_Damage": 0.28
+              },
+              "id": "data:9afb6f464842f331fc5c89f3"
+            }
+          ]
+        },
+        {
+          "presetName": "千咲",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.41,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.52
+              },
+              "id": "data:9160c54943c7fe41d8419735"
+            }
+          ]
+        },
+        {
+          "presetName": "洛可可",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.37,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.65,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.0
+              },
+              "id": "data:aa361062d1721d0e57bb3186"
+            }
+          ]
+        },
+        {
+          "presetName": "桃祈",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.0,
+                "Defence": 0.7,
+                "HP": 0.0,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.4,
+                "HP_Flat": 0.0,
+                "ER": 0.5,
+                "Basic_Attack_Damage": 0.2,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.4
+              },
+              "id": "data:848195fc73c1b43d87bf9c4f"
+            }
+          ]
+        },
+        {
+          "presetName": "丹瑾",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.43,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.18,
+                "Heavy_Attack_Damage": 0.41,
+                "Skill_Damage": 0.25,
+                "Ult_Damage": 0.15
+              },
+              "id": "data:713df59c7c4bba312f374b3c"
+            }
+          ]
+        },
+        {
+          "presetName": "暗主",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 0.9,
+                "Crit_Damage": 1.0,
+                "Attack": 0.75,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.39,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.22,
+                "Heavy_Attack_Damage": 0.22,
+                "Skill_Damage": 0.18,
+                "Ult_Damage": 0.2
+              },
+              "id": "data:1c4a7df352a92301ba9a0036"
+            }
+          ]
+        },
+        {
+          "presetName": "丽贝卡",
+          "variants": [
+            {
+              "variantName": "默认",
+              "weights": {
+                "Crit_Rate": 1.0,
+                "Crit_Damage": 0.9,
+                "Attack": 0.7,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.4,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.25,
+                "Basic_Attack_Damage": 0.68,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.14
+              },
+              "id": "data:6274eb070d1c3bb30e98e877"
+            }
+          ]
         }
       ]
     },
     "qq_bot": {
       "source": {
         "resourceRepository": "https://cnb.cool/loping151/XutheringWavesUID-Resources",
-        "resourceCommit": "ce8fcc11c1c94e9360e1072e2e5594b55b4ceb56",
+        "resourceCommit": "caff8fb02c8c18c1e0047b13e185bcbf67a93e18",
         "resourcePath": "XutheringWavesUID/resource/map/character"
       },
       "presets": [
@@ -8022,6 +10252,129 @@
                 "modal": "default"
               },
               "sourceScoreMax": 81.222
+            }
+          ]
+        },
+        {
+          "presetName": "安娜",
+          "variants": [
+            {
+              "variantName": "4C 暴击/暴击伤害",
+              "mainBuffScore": 11.192902,
+              "cost": 4,
+              "mainStats": [
+                "暴击",
+                "暴击伤害"
+              ],
+              "id": "xwuid:1213:default:4:暴击+暴击伤害",
+              "weights": {
+                "Crit_Rate": 2.4,
+                "Crit_Damage": 1.0,
+                "Attack": 1.39,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.14,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.5,
+                "Basic_Attack_Damage": 0.9792,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.1008,
+                "Ult_Damage": 0.2592
+              },
+              "sourceTemplate": {
+                "characterId": "1213",
+                "modal": "default"
+              },
+              "sourceScoreMax": 93.274
+            },
+            {
+              "variantName": "4C 攻击",
+              "mainBuffScore": 9.867468,
+              "cost": 4,
+              "mainStats": [
+                "攻击%"
+              ],
+              "id": "xwuid:1213:default:4:攻击%",
+              "weights": {
+                "Crit_Rate": 2.4,
+                "Crit_Damage": 1.0,
+                "Attack": 1.39,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.14,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.5,
+                "Basic_Attack_Damage": 0.9792,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.1008,
+                "Ult_Damage": 0.2592
+              },
+              "sourceTemplate": {
+                "characterId": "1213",
+                "modal": "default"
+              },
+              "sourceScoreMax": 93.274
+            },
+            {
+              "variantName": "3C 属性伤害加成/攻击",
+              "mainBuffScore": 11.19294,
+              "cost": 3,
+              "mainStats": [
+                "属性伤害加成",
+                "攻击%"
+              ],
+              "id": "xwuid:1213:default:3:属性伤害加成+攻击%",
+              "weights": {
+                "Crit_Rate": 2.4,
+                "Crit_Damage": 1.0,
+                "Attack": 1.39,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.14,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.5,
+                "Basic_Attack_Damage": 0.9792,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.1008,
+                "Ult_Damage": 0.2592
+              },
+              "sourceTemplate": {
+                "characterId": "1213",
+                "modal": "default"
+              },
+              "sourceScoreMax": 93.274
+            },
+            {
+              "variantName": "1C 攻击",
+              "mainBuffScore": 11.192886,
+              "cost": 1,
+              "mainStats": [
+                "攻击%"
+              ],
+              "id": "xwuid:1213:default:1:攻击%",
+              "weights": {
+                "Crit_Rate": 2.4,
+                "Crit_Damage": 1.0,
+                "Attack": 1.39,
+                "Defence": 0.0,
+                "HP": 0.0,
+                "Attack_Flat": 0.14,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0,
+                "ER": 0.5,
+                "Basic_Attack_Damage": 0.9792,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.1008,
+                "Ult_Damage": 0.2592
+              },
+              "sourceTemplate": {
+                "characterId": "1213",
+                "modal": "default"
+              },
+              "sourceScoreMax": 93.274
             }
           ]
         },
@@ -12279,6 +14632,214 @@
                 "modal": "default"
               },
               "sourceScoreMax": 44.836
+            }
+          ]
+        },
+        {
+          "presetName": "露希尔",
+          "variants": [
+            {
+              "variantName": "4C 治疗效果加成",
+              "mainBuffScore": 12.408,
+              "cost": 4,
+              "mainStats": [
+                "治疗效果加成"
+              ],
+              "id": "xwuid:1513:default:4:治疗效果加成",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 56.106
+            },
+            {
+              "variantName": "4C 生命",
+              "mainBuffScore": 11.55,
+              "cost": 4,
+              "mainStats": [
+                "生命%"
+              ],
+              "id": "xwuid:1513:default:4:生命%",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 56.106
+            },
+            {
+              "variantName": "4C 暴击伤害",
+              "mainBuffScore": 8.8,
+              "cost": 4,
+              "mainStats": [
+                "暴击伤害"
+              ],
+              "id": "xwuid:1513:default:4:暴击伤害",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 56.106
+            },
+            {
+              "variantName": "3C 共鸣效率",
+              "mainBuffScore": 9.6,
+              "cost": 3,
+              "mainStats": [
+                "共鸣效率"
+              ],
+              "id": "xwuid:1513:default:3:共鸣效率",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 53.298
+            },
+            {
+              "variantName": "3C 生命",
+              "mainBuffScore": 9.0,
+              "cost": 3,
+              "mainStats": [
+                "生命%"
+              ],
+              "id": "xwuid:1513:default:3:生命%",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 53.298
+            },
+            {
+              "variantName": "3C 属性伤害加成",
+              "mainBuffScore": 8.4,
+              "cost": 3,
+              "mainStats": [
+                "属性伤害加成"
+              ],
+              "id": "xwuid:1513:default:3:属性伤害加成",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 53.298
+            },
+            {
+              "variantName": "1C 生命",
+              "mainBuffScore": 15.96,
+              "cost": 1,
+              "mainStats": [
+                "生命%"
+              ],
+              "id": "xwuid:1513:default:1:生命%",
+              "weights": {
+                "Crit_Rate": 0.0,
+                "Crit_Damage": 0.33,
+                "Attack": 0.0,
+                "Defence": 0.0,
+                "HP": 1.1,
+                "Attack_Flat": 0.0,
+                "Defence_Flat": 0.0,
+                "HP_Flat": 0.0066,
+                "ER": 1.3,
+                "Basic_Attack_Damage": 0.0,
+                "Heavy_Attack_Damage": 0.0,
+                "Skill_Damage": 0.0,
+                "Ult_Damage": 0.35
+              },
+              "sourceTemplate": {
+                "characterId": "1513",
+                "modal": "default"
+              },
+              "sourceScoreMax": 59.658
             }
           ]
         },
