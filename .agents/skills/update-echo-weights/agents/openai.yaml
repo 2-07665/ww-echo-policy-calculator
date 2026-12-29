@@ -1,0 +1,4 @@
+interface:
+  display_name: "更新声骸评分权重"
+  short_description: "同步三套内置声骸评分预设，核对角色与权重变化并验证数据包"
+  default_prompt: "使用 $update-echo-weights 更新三套内置评分权重，验证数据包并汇报变化。"
